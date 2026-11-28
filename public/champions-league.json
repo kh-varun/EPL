@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T17:01:22.626Z",
+  "fetchedAt": "2026-11-28T22:53:18.769Z",
   "standings": [
     {
       "position": 1,
@@ -615,7 +615,7 @@
         "id": 10233,
         "name": "Sabah FK",
         "shortName": "Sabah FK",
-        "tla": null,
+        "tla": "SAB",
         "crest": "https://crests.football-data.org/10233.png"
       },
       "playedGames": 5,
