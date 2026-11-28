@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-27T23:28:15.444Z",
+  "fetchedAt": "2026-11-28T21:20:05.178Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -4678,6 +4678,193 @@
           "minute": 85,
           "extraMinute": null,
           "ownGoal": true,
+          "penalty": false
+        }
+      ]
+    },
+    "560652": {
+      "utcDate": "2026-11-28T15:00:00Z",
+      "homeTeamId": 341,
+      "awayTeamId": 1076,
+      "stats": {
+        "341": {
+          "shots": 22,
+          "shotsOnTarget": 6,
+          "possession": 53.7,
+          "passes": 456,
+          "passAccuracy": 0.8,
+          "fouls": 12,
+          "corners": 9,
+          "offsides": 1,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "1076": {
+          "shots": 8,
+          "shotsOnTarget": 3,
+          "possession": 46.3,
+          "passes": 397,
+          "passAccuracy": 0.8,
+          "fouls": 11,
+          "corners": 3,
+          "offsides": 1,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 341,
+          "player": "Dominic Calvert-Lewin",
+          "minute": 40,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 341,
+          "player": "Sean Longstaff",
+          "minute": 45,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 341,
+          "player": "Sean Longstaff",
+          "minute": 66,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560653": {
+      "utcDate": "2026-11-28T17:30:00Z",
+      "homeTeamId": 349,
+      "awayTeamId": 58,
+      "stats": {
+        "58": {
+          "shots": 21,
+          "shotsOnTarget": 8,
+          "possession": 66.1,
+          "passes": 568,
+          "passAccuracy": 0.9,
+          "fouls": 11,
+          "corners": 7,
+          "offsides": 1,
+          "yellowCards": 5,
+          "redCards": 0
+        },
+        "349": {
+          "shots": 14,
+          "shotsOnTarget": 5,
+          "possession": 33.9,
+          "passes": 287,
+          "passAccuracy": 0.8,
+          "fouls": 16,
+          "corners": 4,
+          "offsides": 1,
+          "yellowCards": 2,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 58,
+          "player": "Alysson",
+          "minute": 16,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 349,
+          "player": "Emersonn",
+          "minute": 18,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 58,
+          "player": "João Gomes",
+          "minute": 26,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 349,
+          "player": "Leif Davis",
+          "minute": 56,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560655": {
+      "utcDate": "2026-11-28T15:00:00Z",
+      "homeTeamId": 66,
+      "awayTeamId": 402,
+      "stats": {
+        "66": {
+          "shots": 25,
+          "shotsOnTarget": 8,
+          "possession": 59.2,
+          "passes": 504,
+          "passAccuracy": 0.8,
+          "fouls": 9,
+          "corners": 5,
+          "offsides": 2,
+          "yellowCards": 3,
+          "redCards": 0
+        },
+        "402": {
+          "shots": 12,
+          "shotsOnTarget": 4,
+          "possession": 40.8,
+          "passes": 342,
+          "passAccuracy": 0.7,
+          "fouls": 17,
+          "corners": 5,
+          "offsides": 1,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 402,
+          "player": "Callum Wilson",
+          "minute": 19,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 402,
+          "player": "Callum Wilson",
+          "minute": 32,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 402,
+          "player": "Kristoffer Ajer",
+          "minute": 82,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 402,
+          "player": "Kevin Schade",
+          "minute": 90,
+          "extraMinute": null,
+          "ownGoal": false,
           "penalty": false
         }
       ]
