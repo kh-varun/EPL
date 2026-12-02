@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T18:45:25.742Z",
+  "fetchedAt": "2026-12-02T08:26:41.035Z",
   "standings": [
     {
       "position": 1,
@@ -251,6 +251,25 @@
     {
       "position": 14,
       "team": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "shortName": "Coventry City",
+        "tla": "COV",
+        "crest": "https://crests.football-data.org/1076.png"
+      },
+      "playedGames": 13,
+      "won": 5,
+      "draw": 0,
+      "lost": 8,
+      "points": 15,
+      "goalsFor": 15,
+      "goalsAgainst": 24,
+      "goalDifference": -9,
+      "form": null
+    },
+    {
+      "position": 15,
+      "team": {
         "id": 351,
         "name": "Nottingham Forest FC",
         "shortName": "Nottingham",
@@ -268,7 +287,7 @@
       "form": null
     },
     {
-      "position": 15,
+      "position": 16,
       "team": {
         "id": 349,
         "name": "Ipswich Town FC",
@@ -276,33 +295,14 @@
         "tla": "IPS",
         "crest": "https://crests.football-data.org/349.png"
       },
-      "playedGames": 12,
+      "playedGames": 13,
       "won": 3,
       "draw": 3,
-      "lost": 6,
+      "lost": 7,
       "points": 12,
       "goalsFor": 17,
-      "goalsAgainst": 24,
-      "goalDifference": -7,
-      "form": null
-    },
-    {
-      "position": 16,
-      "team": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "shortName": "Coventry City",
-        "tla": "COV",
-        "crest": "https://crests.football-data.org/1076.png"
-      },
-      "playedGames": 12,
-      "won": 4,
-      "draw": 0,
-      "lost": 8,
-      "points": 12,
-      "goalsFor": 13,
-      "goalsAgainst": 24,
-      "goalDifference": -11,
+      "goalsAgainst": 26,
+      "goalDifference": -9,
       "form": null
     },
     {
@@ -383,6 +383,31 @@
     }
   ],
   "lastResults": [
+    {
+      "id": 560668,
+      "utcDate": "2026-12-01T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 13,
+      "homeTeam": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "shortName": "Coventry City",
+        "tla": "COV",
+        "crest": "https://crests.football-data.org/1076.png"
+      },
+      "awayTeam": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "shortName": "Ipswich Town",
+        "tla": "IPS",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "winner": "HOME_TEAM"
+      }
+    },
     {
       "id": 560654,
       "utcDate": "2026-11-29T16:30:00Z",
@@ -3386,32 +3411,6 @@
   ],
   "nextFixtures": [
     {
-      "id": 560668,
-      "utcDate": "2026-12-01T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 13,
-      "homeTeam": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "shortName": "Coventry City",
-        "tla": "COV",
-        "crest": "https://crests.football-data.org/1076.png"
-      },
-      "awayTeam": {
-        "id": 349,
-        "name": "Ipswich Town FC",
-        "shortName": "Ipswich Town",
-        "tla": "IPS",
-        "crest": "https://crests.football-data.org/349.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
       "id": 560663,
       "utcDate": "2026-12-02T19:30:00Z",
       "status": "TIMED",
@@ -3435,7 +3434,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560664,
@@ -3461,7 +3460,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560665,
@@ -3487,7 +3486,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560669,
@@ -3513,7 +3512,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560666,
@@ -3539,7 +3538,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560667,
@@ -3565,7 +3564,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560670,
@@ -3591,7 +3590,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560671,
@@ -3617,7 +3616,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560662,
@@ -3643,7 +3642,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560676,
