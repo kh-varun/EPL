@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T08:26:41.690Z",
+  "fetchedAt": "2026-12-03T10:26:37.276Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -5211,6 +5211,275 @@
         }
       ]
     },
+    "560663": {
+      "utcDate": "2026-12-02T19:30:00Z",
+      "homeTeamId": 64,
+      "awayTeamId": 71,
+      "stats": {
+        "64": {
+          "shots": 27,
+          "shotsOnTarget": 7,
+          "possession": 69.3,
+          "passes": 561,
+          "passAccuracy": 0.8,
+          "fouls": 6,
+          "corners": 10,
+          "offsides": 1,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "71": {
+          "shots": 10,
+          "shotsOnTarget": 2,
+          "possession": 30.7,
+          "passes": 254,
+          "passAccuracy": 0.6,
+          "fouls": 8,
+          "corners": 2,
+          "offsides": 2,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 64,
+          "player": "Florian Wirtz",
+          "minute": 9,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 71,
+          "player": "Wilson Isidor",
+          "minute": 33,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 64,
+          "player": "Bradley Barcola",
+          "minute": 90,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560664": {
+      "utcDate": "2026-12-02T19:30:00Z",
+      "homeTeamId": 322,
+      "awayTeamId": 351,
+      "stats": {
+        "322": {
+          "shots": 17,
+          "shotsOnTarget": 6,
+          "possession": 37.2,
+          "passes": 321,
+          "passAccuracy": 0.7,
+          "fouls": 11,
+          "corners": 8,
+          "offsides": 0,
+          "yellowCards": 3,
+          "redCards": 0
+        },
+        "351": {
+          "shots": 12,
+          "shotsOnTarget": 4,
+          "possession": 62.8,
+          "passes": 563,
+          "passAccuracy": 0.8,
+          "fouls": 13,
+          "corners": 2,
+          "offsides": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 351,
+          "player": "Ryan Yates",
+          "minute": 43,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 322,
+          "player": "Oliver McBurnie",
+          "minute": 45,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
+    },
+    "560665": {
+      "utcDate": "2026-12-02T19:30:00Z",
+      "homeTeamId": 61,
+      "awayTeamId": 354,
+      "stats": {
+        "61": {
+          "shots": 24,
+          "shotsOnTarget": 10,
+          "possession": 73.2,
+          "passes": 716,
+          "passAccuracy": 0.9,
+          "fouls": 4,
+          "corners": 12,
+          "offsides": 2,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "354": {
+          "shots": 9,
+          "shotsOnTarget": 2,
+          "possession": 26.8,
+          "passes": 263,
+          "passAccuracy": 0.7,
+          "fouls": 12,
+          "corners": 1,
+          "offsides": 2,
+          "yellowCards": 4,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 354,
+          "player": "Jean-Philippe Mateta",
+          "minute": 49,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 61,
+          "player": "Levi Colwill",
+          "minute": 90,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 61,
+          "player": "Estêvão",
+          "minute": 90,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560666": {
+      "utcDate": "2026-12-02T20:15:00Z",
+      "homeTeamId": 58,
+      "awayTeamId": 62,
+      "stats": {
+        "58": {
+          "shots": 14,
+          "shotsOnTarget": 4,
+          "possession": 56.4,
+          "passes": 469,
+          "passAccuracy": 0.8,
+          "fouls": 9,
+          "corners": 9,
+          "offsides": 1,
+          "yellowCards": 3,
+          "redCards": 0
+        },
+        "62": {
+          "shots": 14,
+          "shotsOnTarget": 3,
+          "possession": 43.6,
+          "passes": 353,
+          "passAccuracy": 0.8,
+          "fouls": 9,
+          "corners": 6,
+          "offsides": 1,
+          "yellowCards": 4,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 62,
+          "player": "Jake O'Brien",
+          "minute": 7,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 58,
+          "player": "João Gomes",
+          "minute": 60,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 58,
+          "player": "Brian Madjo",
+          "minute": 75,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560667": {
+      "utcDate": "2026-12-02T20:15:00Z",
+      "homeTeamId": 402,
+      "awayTeamId": 57,
+      "stats": {
+        "57": {
+          "shots": 17,
+          "shotsOnTarget": 6,
+          "possession": 50,
+          "passes": 442,
+          "passAccuracy": 0.8,
+          "fouls": 11,
+          "corners": 3,
+          "offsides": 1,
+          "yellowCards": 2,
+          "redCards": 0
+        },
+        "402": {
+          "shots": 13,
+          "shotsOnTarget": 4,
+          "possession": 50,
+          "passes": 431,
+          "passAccuracy": 0.8,
+          "fouls": 8,
+          "corners": 3,
+          "offsides": 2,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 57,
+          "player": "Eberechi Eze",
+          "minute": 29,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 402,
+          "player": "Dango Ouattara",
+          "minute": 88,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
     "560668": {
       "utcDate": "2026-12-01T20:00:00Z",
       "homeTeamId": 1076,
@@ -5259,6 +5528,144 @@
           "penalty": false
         }
       ]
+    },
+    "560669": {
+      "utcDate": "2026-12-02T19:30:00Z",
+      "homeTeamId": 65,
+      "awayTeamId": 341,
+      "stats": {
+        "65": {
+          "shots": 11,
+          "shotsOnTarget": 3,
+          "possession": 51.3,
+          "passes": 508,
+          "passAccuracy": 0.8,
+          "fouls": 9,
+          "corners": 5,
+          "offsides": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        "341": {
+          "shots": 9,
+          "shotsOnTarget": 1,
+          "possession": 48.7,
+          "passes": 464,
+          "passAccuracy": 0.8,
+          "fouls": 13,
+          "corners": 5,
+          "offsides": 1,
+          "yellowCards": 0,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 65,
+          "player": "Enzo Fernández",
+          "minute": 28,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 65,
+          "player": "Erling Haaland",
+          "minute": 40,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560670": {
+      "utcDate": "2026-12-02T20:15:00Z",
+      "homeTeamId": 67,
+      "awayTeamId": 66,
+      "stats": {
+        "66": {
+          "shots": 13,
+          "shotsOnTarget": 3,
+          "possession": 59.9,
+          "passes": 511,
+          "passAccuracy": 0.8,
+          "fouls": 11,
+          "corners": 3,
+          "offsides": 0,
+          "yellowCards": 3,
+          "redCards": 0
+        },
+        "67": {
+          "shots": 12,
+          "shotsOnTarget": 5,
+          "possession": 40.1,
+          "passes": 334,
+          "passAccuracy": 0.7,
+          "fouls": 15,
+          "corners": 4,
+          "offsides": 3,
+          "yellowCards": 3,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 67,
+          "player": "Harvey Barnes",
+          "minute": 30,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 67,
+          "player": "Harvey Barnes",
+          "minute": 85,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 66,
+          "player": "Luke Shaw",
+          "minute": 88,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560671": {
+      "utcDate": "2026-12-02T20:15:00Z",
+      "homeTeamId": 1044,
+      "awayTeamId": 397,
+      "stats": {
+        "397": {
+          "shots": 15,
+          "shotsOnTarget": 3,
+          "possession": 53.9,
+          "passes": 431,
+          "passAccuracy": 0.7,
+          "fouls": 19,
+          "corners": 7,
+          "offsides": 2,
+          "yellowCards": 2,
+          "redCards": 0
+        },
+        "1044": {
+          "shots": 13,
+          "shotsOnTarget": 4,
+          "possession": 46.1,
+          "passes": 376,
+          "passAccuracy": 0.7,
+          "fouls": 13,
+          "corners": 1,
+          "offsides": 1,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": []
     }
   }
 }
