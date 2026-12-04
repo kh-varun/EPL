@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T04:14:31.852Z",
+  "fetchedAt": "2026-12-04T13:54:09.988Z",
   "odds": {
     "560672": {
       "eventTicker": "KXEPLGAME-26DEC06TOTARS",
@@ -68,7 +68,7 @@
       },
       "away": {
         "label": "Sunderland",
-        "probability": 20,
+        "probability": 21,
         "ticker": "KXEPLGAME-26DEC06NEWSUN-SUN"
       },
       "draw": {
@@ -92,7 +92,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 25,
+        "probability": 24,
         "ticker": "KXEPLGAME-26DEC05CFCLFC-TIE"
       }
     },
@@ -177,7 +177,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec06eveful",
       "home": {
         "label": "Everton",
-        "probability": 41,
+        "probability": 42,
         "ticker": "KXEPLGAME-26DEC06EVEFUL-EVE"
       },
       "away": {
@@ -239,7 +239,7 @@
       },
       "away": {
         "label": "Tottenham",
-        "probability": 60,
+        "probability": 58,
         "ticker": "KXEPLGAME-26DEC14HULTOT-TOT"
       },
       "draw": {
@@ -272,12 +272,12 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec12ipsnew",
       "home": {
         "label": "Ipswich Town",
-        "probability": 31,
+        "probability": 32,
         "ticker": "KXEPLGAME-26DEC12IPSNEW-IPS"
       },
       "away": {
         "label": "Newcastle",
-        "probability": 44,
+        "probability": 43,
         "ticker": "KXEPLGAME-26DEC12IPSNEW-NEW"
       },
       "draw": {
@@ -315,7 +315,7 @@
       },
       "away": {
         "label": "Bournemouth",
-        "probability": 18,
+        "probability": 16,
         "ticker": "KXEPLGAME-26DEC13ARSBOU-BOU"
       },
       "draw": {
