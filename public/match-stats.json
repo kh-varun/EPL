@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T10:26:37.276Z",
+  "fetchedAt": "2026-12-04T07:11:50.597Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -5205,6 +5205,55 @@
           "teamId": 354,
           "player": "Adam Wharton",
           "minute": 90,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560662": {
+      "utcDate": "2026-12-03T20:00:00Z",
+      "homeTeamId": 73,
+      "awayTeamId": 63,
+      "stats": {
+        "63": {
+          "shots": 9,
+          "shotsOnTarget": 4,
+          "possession": 43.4,
+          "passes": 426,
+          "passAccuracy": 0.8,
+          "fouls": 8,
+          "corners": 1,
+          "offsides": 5,
+          "yellowCards": 2,
+          "redCards": 0
+        },
+        "73": {
+          "shots": 12,
+          "shotsOnTarget": 1,
+          "possession": 56.6,
+          "passes": 552,
+          "passAccuracy": 0.9,
+          "fouls": 15,
+          "corners": 5,
+          "offsides": 3,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 63,
+          "player": "Rodrigo Muniz",
+          "minute": 21,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 73,
+          "player": "Lucas Bergvall",
+          "minute": 60,
           "extraMinute": null,
           "ownGoal": false,
           "penalty": false

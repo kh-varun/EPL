@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T15:46:14.259Z",
+  "fetchedAt": "2026-12-04T07:11:50.081Z",
   "standings": [
     {
       "position": 1,
@@ -137,6 +137,25 @@
     {
       "position": 8,
       "team": {
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "shortName": "Tottenham",
+        "tla": "TOT",
+        "crest": "https://crests.football-data.org/73.png"
+      },
+      "playedGames": 13,
+      "won": 5,
+      "draw": 4,
+      "lost": 4,
+      "points": 19,
+      "goalsFor": 15,
+      "goalsAgainst": 12,
+      "goalDifference": 3,
+      "form": null
+    },
+    {
+      "position": 9,
+      "team": {
         "id": 61,
         "name": "Chelsea FC",
         "shortName": "Chelsea",
@@ -154,7 +173,7 @@
       "form": null
     },
     {
-      "position": 9,
+      "position": 10,
       "team": {
         "id": 67,
         "name": "Newcastle United FC",
@@ -173,7 +192,7 @@
       "form": null
     },
     {
-      "position": 10,
+      "position": 11,
       "team": {
         "id": 322,
         "name": "Hull City AFC",
@@ -188,25 +207,6 @@
       "points": 18,
       "goalsFor": 17,
       "goalsAgainst": 14,
-      "goalDifference": 3,
-      "form": null
-    },
-    {
-      "position": 11,
-      "team": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "shortName": "Tottenham",
-        "tla": "TOT",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "playedGames": 12,
-      "won": 5,
-      "draw": 3,
-      "lost": 4,
-      "points": 18,
-      "goalsFor": 14,
-      "goalsAgainst": 11,
       "goalDifference": 3,
       "form": null
     },
@@ -289,6 +289,25 @@
     {
       "position": 16,
       "team": {
+        "id": 63,
+        "name": "Fulham FC",
+        "shortName": "Fulham",
+        "tla": "FUL",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "playedGames": 13,
+      "won": 2,
+      "draw": 6,
+      "lost": 5,
+      "points": 12,
+      "goalsFor": 13,
+      "goalsAgainst": 16,
+      "goalDifference": -3,
+      "form": null
+    },
+    {
+      "position": 17,
+      "team": {
         "id": 349,
         "name": "Ipswich Town FC",
         "shortName": "Ipswich Town",
@@ -303,25 +322,6 @@
       "goalsFor": 17,
       "goalsAgainst": 26,
       "goalDifference": -9,
-      "form": null
-    },
-    {
-      "position": 17,
-      "team": {
-        "id": 63,
-        "name": "Fulham FC",
-        "shortName": "Fulham",
-        "tla": "FUL",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "playedGames": 12,
-      "won": 2,
-      "draw": 5,
-      "lost": 5,
-      "points": 11,
-      "goalsFor": 12,
-      "goalsAgainst": 15,
-      "goalDifference": -3,
       "form": null
     },
     {
@@ -383,6 +383,31 @@
     }
   ],
   "lastResults": [
+    {
+      "id": 560662,
+      "utcDate": "2026-12-03T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 13,
+      "homeTeam": {
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "shortName": "Tottenham",
+        "tla": "TOT",
+        "crest": "https://crests.football-data.org/73.png"
+      },
+      "awayTeam": {
+        "id": 63,
+        "name": "Fulham FC",
+        "shortName": "Fulham",
+        "tla": "FUL",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "winner": "DRAW"
+      }
+    },
     {
       "id": 560666,
       "utcDate": "2026-12-02T20:15:00Z",
@@ -3610,32 +3635,6 @@
     }
   ],
   "nextFixtures": [
-    {
-      "id": 560662,
-      "utcDate": "2026-12-03T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 13,
-      "homeTeam": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "shortName": "Tottenham",
-        "tla": "TOT",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "awayTeam": {
-        "id": 63,
-        "name": "Fulham FC",
-        "shortName": "Fulham",
-        "tla": "FUL",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": "USA Network"
-    },
     {
       "id": 560676,
       "utcDate": "2026-12-05T12:30:00Z",
