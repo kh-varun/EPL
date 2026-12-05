@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T07:11:50.597Z",
+  "fetchedAt": "2026-12-05T20:53:06.927Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -5711,6 +5711,347 @@
           "corners": 1,
           "offsides": 1,
           "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": []
+    },
+    "560673": {
+      "utcDate": "2026-12-05T16:35:00Z",
+      "homeTeamId": 66,
+      "awayTeamId": 1076,
+      "stats": {
+        "66": {
+          "shots": 24,
+          "shotsOnTarget": 10,
+          "possession": 56.5,
+          "passes": 529,
+          "passAccuracy": 0.8,
+          "fouls": 14,
+          "corners": 4,
+          "offsides": 2,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "1076": {
+          "shots": 10,
+          "shotsOnTarget": 6,
+          "possession": 43.5,
+          "passes": 382,
+          "passAccuracy": 0.8,
+          "fouls": 10,
+          "corners": 5,
+          "offsides": 1,
+          "yellowCards": 2,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 66,
+          "player": "Matheus Cunha",
+          "minute": 8,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 66,
+          "player": "Matheus Cunha",
+          "minute": 10,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 66,
+          "player": "Bruno Fernandes",
+          "minute": 30,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 1076,
+          "player": "Jack Rudoni",
+          "minute": 53,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
+    },
+    "560674": {
+      "utcDate": "2026-12-05T15:00:00Z",
+      "homeTeamId": 341,
+      "awayTeamId": 349,
+      "stats": {
+        "341": {
+          "shots": 10,
+          "shotsOnTarget": 3,
+          "possession": 57.8,
+          "passes": 541,
+          "passAccuracy": 0.8,
+          "fouls": 14,
+          "corners": 3,
+          "offsides": 1,
+          "yellowCards": 2,
+          "redCards": 0
+        },
+        "349": {
+          "shots": 6,
+          "shotsOnTarget": 1,
+          "possession": 42.2,
+          "passes": 399,
+          "passAccuracy": 0.8,
+          "fouls": 12,
+          "corners": 2,
+          "offsides": 1,
+          "yellowCards": 3,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 341,
+          "player": "Dominic Calvert-Lewin",
+          "minute": 4,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 349,
+          "player": "Florentino",
+          "minute": 68,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 341,
+          "player": "Dominic Calvert-Lewin",
+          "minute": 90,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560676": {
+      "utcDate": "2026-12-05T12:30:00Z",
+      "homeTeamId": 61,
+      "awayTeamId": 64,
+      "stats": {
+        "61": {
+          "shots": 23,
+          "shotsOnTarget": 10,
+          "possession": 53.9,
+          "passes": 488,
+          "passAccuracy": 0.8,
+          "fouls": 13,
+          "corners": 7,
+          "offsides": 1,
+          "yellowCards": 4,
+          "redCards": 0
+        },
+        "64": {
+          "shots": 9,
+          "shotsOnTarget": 2,
+          "possession": 46.1,
+          "passes": 420,
+          "passAccuracy": 0.8,
+          "fouls": 13,
+          "corners": 3,
+          "offsides": 2,
+          "yellowCards": 3,
+          "redCards": 1
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 61,
+          "player": "Moisés Caicedo",
+          "minute": 17,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 61,
+          "player": "Emmanuel Emegha",
+          "minute": 82,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 61,
+          "player": "Estêvão",
+          "minute": 87,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560678": {
+      "utcDate": "2026-12-05T15:00:00Z",
+      "homeTeamId": 1044,
+      "awayTeamId": 322,
+      "stats": {
+        "322": {
+          "shots": 6,
+          "shotsOnTarget": 4,
+          "possession": 27.2,
+          "passes": 220,
+          "passAccuracy": 0.6,
+          "fouls": 8,
+          "corners": 2,
+          "offsides": 2,
+          "yellowCards": 2,
+          "redCards": 0
+        },
+        "1044": {
+          "shots": 24,
+          "shotsOnTarget": 8,
+          "possession": 72.8,
+          "passes": 596,
+          "passAccuracy": 0.9,
+          "fouls": 10,
+          "corners": 13,
+          "offsides": 4,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 322,
+          "player": "Lucas Gourna-Douath",
+          "minute": 29,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 322,
+          "player": "Mohamed Belloumi",
+          "minute": 67,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560679": {
+      "utcDate": "2026-12-05T15:00:00Z",
+      "homeTeamId": 58,
+      "awayTeamId": 354,
+      "stats": {
+        "58": {
+          "shots": 22,
+          "shotsOnTarget": 7,
+          "possession": 67.7,
+          "passes": 620,
+          "passAccuracy": 0.9,
+          "fouls": 9,
+          "corners": 12,
+          "offsides": 1,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "354": {
+          "shots": 5,
+          "shotsOnTarget": 4,
+          "possession": 32.3,
+          "passes": 306,
+          "passAccuracy": 0.8,
+          "fouls": 12,
+          "corners": 0,
+          "offsides": 2,
+          "yellowCards": 5,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 354,
+          "player": "Jean-Philippe Mateta",
+          "minute": 13,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 354,
+          "player": "Yéremy Pino",
+          "minute": 35,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 354,
+          "player": "Jean-Philippe Mateta",
+          "minute": 42,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 58,
+          "player": "Alysson",
+          "minute": 79,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 58,
+          "player": "Brian Madjo",
+          "minute": 84,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 58,
+          "player": "Ibrahim Mbaye",
+          "minute": 90,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560680": {
+      "utcDate": "2026-12-05T17:30:00Z",
+      "homeTeamId": 351,
+      "awayTeamId": 397,
+      "stats": {
+        "351": {
+          "shots": 14,
+          "shotsOnTarget": 2,
+          "possession": 36.3,
+          "passes": 359,
+          "passAccuracy": 0.7,
+          "fouls": 9,
+          "corners": 5,
+          "offsides": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "397": {
+          "shots": 16,
+          "shotsOnTarget": 1,
+          "possession": 63.7,
+          "passes": 638,
+          "passAccuracy": 0.8,
+          "fouls": 10,
+          "corners": 4,
+          "offsides": 1,
+          "yellowCards": 2,
           "redCards": 0
         }
       },
