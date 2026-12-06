@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T20:53:06.927Z",
+  "fetchedAt": "2026-12-06T01:55:57.541Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -5889,6 +5889,55 @@
           "teamId": 61,
           "player": "Estêvão",
           "minute": 87,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560677": {
+      "utcDate": "2026-12-05T20:00:00Z",
+      "homeTeamId": 402,
+      "awayTeamId": 65,
+      "stats": {
+        "65": {
+          "shots": 17,
+          "shotsOnTarget": 7,
+          "possession": 45.9,
+          "passes": 406,
+          "passAccuracy": 0.8,
+          "fouls": 15,
+          "corners": 4,
+          "offsides": 1,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "402": {
+          "shots": 14,
+          "shotsOnTarget": 4,
+          "possession": 54.1,
+          "passes": 467,
+          "passAccuracy": 0.9,
+          "fouls": 19,
+          "corners": 7,
+          "offsides": 3,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 65,
+          "player": "Erling Haaland",
+          "minute": 45,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "teamId": 402,
+          "player": "Igor Thiago",
+          "minute": 88,
           "extraMinute": null,
           "ownGoal": false,
           "penalty": false

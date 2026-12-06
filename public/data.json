@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T20:53:04.651Z",
+  "fetchedAt": "2026-12-06T01:55:57.096Z",
   "standings": [
     {
       "position": 1,
@@ -30,13 +30,13 @@
         "crest": "https://crests.football-data.org/65.png"
       },
       "playedGames": 14,
-      "won": 9,
-      "draw": 2,
+      "won": 8,
+      "draw": 3,
       "lost": 3,
-      "points": 29,
+      "points": 27,
       "goalsFor": 27,
-      "goalsAgainst": 16,
-      "goalDifference": 11,
+      "goalsAgainst": 17,
+      "goalDifference": 10,
       "form": null
     },
     {
@@ -99,6 +99,25 @@
     {
       "position": 6,
       "team": {
+        "id": 402,
+        "name": "Brentford FC",
+        "shortName": "Brentford",
+        "tla": "BRE",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "playedGames": 14,
+      "won": 5,
+      "draw": 7,
+      "lost": 2,
+      "points": 22,
+      "goalsFor": 26,
+      "goalsAgainst": 13,
+      "goalDifference": 13,
+      "form": null
+    },
+    {
+      "position": 7,
+      "team": {
         "id": 61,
         "name": "Chelsea FC",
         "shortName": "Chelsea",
@@ -116,7 +135,7 @@
       "form": null
     },
     {
-      "position": 7,
+      "position": 8,
       "team": {
         "id": 1044,
         "name": "AFC Bournemouth",
@@ -132,25 +151,6 @@
       "goalsFor": 20,
       "goalsAgainst": 17,
       "goalDifference": 3,
-      "form": null
-    },
-    {
-      "position": 8,
-      "team": {
-        "id": 402,
-        "name": "Brentford FC",
-        "shortName": "Brentford",
-        "tla": "BRE",
-        "crest": "https://crests.football-data.org/402.png"
-      },
-      "playedGames": 14,
-      "won": 5,
-      "draw": 6,
-      "lost": 3,
-      "points": 21,
-      "goalsFor": 25,
-      "goalsAgainst": 13,
-      "goalDifference": 12,
       "form": null
     },
     {
@@ -383,6 +383,31 @@
     }
   ],
   "lastResults": [
+    {
+      "id": 560677,
+      "utcDate": "2026-12-05T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 14,
+      "homeTeam": {
+        "id": 402,
+        "name": "Brentford FC",
+        "shortName": "Brentford",
+        "tla": "BRE",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "awayTeam": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "shortName": "Man City",
+        "tla": "MCI",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "winner": "DRAW"
+      }
+    },
     {
       "id": 560680,
       "utcDate": "2026-12-05T17:30:00Z",
@@ -3785,32 +3810,6 @@
     }
   ],
   "nextFixtures": [
-    {
-      "id": 560677,
-      "utcDate": "2026-12-05T20:00:00Z",
-      "status": "IN_PLAY",
-      "matchday": 14,
-      "homeTeam": {
-        "id": 402,
-        "name": "Brentford FC",
-        "shortName": "Brentford",
-        "tla": "BRE",
-        "crest": "https://crests.football-data.org/402.png"
-      },
-      "awayTeam": {
-        "id": 65,
-        "name": "Manchester City FC",
-        "shortName": "Man City",
-        "tla": "MCI",
-        "crest": "https://crests.football-data.org/65.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1,
-        "winner": "AWAY_TEAM"
-      },
-      "broadcast": "Peacock"
-    },
     {
       "id": 560675,
       "utcDate": "2026-12-06T14:00:00Z",
