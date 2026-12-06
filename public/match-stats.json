@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T01:55:57.541Z",
+  "fetchedAt": "2026-12-06T18:11:12.633Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -5838,6 +5838,47 @@
         }
       ]
     },
+    "560675": {
+      "utcDate": "2026-12-06T14:00:00Z",
+      "homeTeamId": 67,
+      "awayTeamId": 71,
+      "stats": {
+        "67": {
+          "shots": 20,
+          "shotsOnTarget": 4,
+          "possession": 69,
+          "passes": 491,
+          "passAccuracy": 0.8,
+          "fouls": 13,
+          "corners": 16,
+          "offsides": 2,
+          "yellowCards": 1,
+          "redCards": 1
+        },
+        "71": {
+          "shots": 5,
+          "shotsOnTarget": 3,
+          "possession": 31,
+          "passes": 232,
+          "passAccuracy": 0.6,
+          "fouls": 16,
+          "corners": 0,
+          "offsides": 0,
+          "yellowCards": 3,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 71,
+          "player": "Trai Hume",
+          "minute": 45,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": true
+        }
+      ]
+    },
     "560676": {
       "utcDate": "2026-12-05T12:30:00Z",
       "homeTeamId": 61,
@@ -6105,6 +6146,71 @@
         }
       },
       "scorers": []
+    },
+    "560681": {
+      "utcDate": "2026-12-06T14:00:00Z",
+      "homeTeamId": 62,
+      "awayTeamId": 63,
+      "stats": {
+        "62": {
+          "shots": 20,
+          "shotsOnTarget": 6,
+          "possession": 48.8,
+          "passes": 438,
+          "passAccuracy": 0.8,
+          "fouls": 5,
+          "corners": 11,
+          "offsides": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "63": {
+          "shots": 15,
+          "shotsOnTarget": 6,
+          "possession": 51.2,
+          "passes": 484,
+          "passAccuracy": 0.9,
+          "fouls": 12,
+          "corners": 5,
+          "offsides": 0,
+          "yellowCards": 2,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 62,
+          "player": "Thierno Barry",
+          "minute": 19,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 63,
+          "player": "Hugo Larsson",
+          "minute": 22,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 62,
+          "player": "Kiernan Dewsbury-Hall",
+          "minute": 68,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 63,
+          "player": "Kenny Tete",
+          "minute": 82,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     }
   }
 }
