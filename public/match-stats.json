@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T18:11:12.633Z",
+  "fetchedAt": "2026-12-07T00:09:35.594Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -5715,6 +5715,55 @@
         }
       },
       "scorers": []
+    },
+    "560672": {
+      "utcDate": "2026-12-06T16:30:00Z",
+      "homeTeamId": 73,
+      "awayTeamId": 57,
+      "stats": {
+        "57": {
+          "shots": 10,
+          "shotsOnTarget": 4,
+          "possession": 61.1,
+          "passes": 522,
+          "passAccuracy": 0.9,
+          "fouls": 12,
+          "corners": 3,
+          "offsides": 4,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "73": {
+          "shots": 13,
+          "shotsOnTarget": 4,
+          "possession": 38.9,
+          "passes": 330,
+          "passAccuracy": 0.8,
+          "fouls": 16,
+          "corners": 3,
+          "offsides": 2,
+          "yellowCards": 2,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 73,
+          "player": "Mohammed Kudus",
+          "minute": 37,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 57,
+          "player": "Gabriel Magalhães",
+          "minute": 74,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
     },
     "560673": {
       "utcDate": "2026-12-05T16:35:00Z",
