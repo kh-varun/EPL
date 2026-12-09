@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T04:58:31.195Z",
+  "fetchedAt": "2026-12-09T18:45:36.455Z",
   "odds": {
     "560682": {
       "eventTicker": "KXEPLGAME-26DEC13SUNNFO",
@@ -16,7 +16,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 31,
+        "probability": 32,
         "ticker": "KXEPLGAME-26DEC13SUNNFO-TIE"
       }
     },
@@ -35,7 +35,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 26,
+        "probability": 25,
         "ticker": "KXEPLGAME-26DEC13CRYMUN-TIE"
       }
     },
@@ -87,7 +87,7 @@
       },
       "away": {
         "label": "Newcastle",
-        "probability": 48,
+        "probability": 47,
         "ticker": "KXEPLGAME-26DEC12IPSNEW-NEW"
       },
       "draw": {
@@ -111,7 +111,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 26,
+        "probability": 27,
         "ticker": "KXEPLGAME-26DEC13COVAVL-TIE"
       }
     },
@@ -120,7 +120,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec13arsbou",
       "home": {
         "label": "Arsenal",
-        "probability": 61,
+        "probability": 60,
         "ticker": "KXEPLGAME-26DEC13ARSBOU-ARS"
       },
       "away": {
@@ -139,7 +139,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec12mcicfc",
       "home": {
         "label": "Man City",
-        "probability": 62,
+        "probability": 61,
         "ticker": "KXEPLGAME-26DEC12MCICFC-MCI"
       },
       "away": {
@@ -149,7 +149,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 20,
+        "probability": 21,
         "ticker": "KXEPLGAME-26DEC12MCICFC-TIE"
       }
     },
@@ -244,7 +244,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 28,
+        "probability": 29,
         "ticker": "KXEPLGAME-26DEC20NFOEVE-TIE"
       }
     },
@@ -253,7 +253,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec19brenew",
       "home": {
         "label": "Brentford",
-        "probability": 53,
+        "probability": 55,
         "ticker": "KXEPLGAME-26DEC19BRENEW-BRE"
       },
       "away": {
@@ -291,7 +291,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec20suncry",
       "home": {
         "label": "Sunderland",
-        "probability": 43,
+        "probability": 44,
         "ticker": "KXEPLGAME-26DEC20SUNCRY-SUN"
       },
       "away": {
@@ -301,7 +301,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 27,
+        "probability": 28,
         "ticker": "KXEPLGAME-26DEC20SUNCRY-TIE"
       }
     },
@@ -310,7 +310,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec19boucov",
       "home": {
         "label": "Bournemouth",
-        "probability": 63,
+        "probability": 67,
         "ticker": "KXEPLGAME-26DEC19BOUCOV-BOU"
       },
       "away": {
