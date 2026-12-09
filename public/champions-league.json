@@ -1,8 +1,27 @@
 {
-  "fetchedAt": "2026-12-08T16:03:29.689Z",
+  "fetchedAt": "2026-12-09T01:57:43.965Z",
   "standings": [
     {
       "position": 1,
+      "team": {
+        "id": 81,
+        "name": "FC Barcelona",
+        "shortName": "Barça",
+        "tla": "FCB",
+        "crest": "https://crests.football-data.org/81.png"
+      },
+      "playedGames": 6,
+      "won": 5,
+      "draw": 0,
+      "lost": 1,
+      "points": 15,
+      "goalsFor": 20,
+      "goalsAgainst": 8,
+      "goalDifference": 12,
+      "form": null
+    },
+    {
+      "position": 2,
       "team": {
         "id": 86,
         "name": "Real Madrid CF",
@@ -21,7 +40,7 @@
       "form": null
     },
     {
-      "position": 2,
+      "position": 3,
       "team": {
         "id": 524,
         "name": "Paris Saint-Germain FC",
@@ -29,18 +48,18 @@
         "tla": "PSG",
         "crest": "https://crests.football-data.org/524.png"
       },
-      "playedGames": 5,
+      "playedGames": 6,
       "won": 4,
-      "draw": 1,
+      "draw": 2,
       "lost": 0,
-      "points": 13,
-      "goalsFor": 22,
-      "goalsAgainst": 7,
+      "points": 14,
+      "goalsFor": 23,
+      "goalsAgainst": 8,
       "goalDifference": 15,
       "form": null
     },
     {
-      "position": 3,
+      "position": 4,
       "team": {
         "id": 7397,
         "name": "Como 1907",
@@ -56,25 +75,6 @@
       "goalsFor": 20,
       "goalsAgainst": 6,
       "goalDifference": 14,
-      "form": null
-    },
-    {
-      "position": 4,
-      "team": {
-        "id": 81,
-        "name": "FC Barcelona",
-        "shortName": "Barça",
-        "tla": "FCB",
-        "crest": "https://crests.football-data.org/81.png"
-      },
-      "playedGames": 5,
-      "won": 4,
-      "draw": 0,
-      "lost": 1,
-      "points": 12,
-      "goalsFor": 18,
-      "goalsAgainst": 7,
-      "goalDifference": 11,
       "form": null
     },
     {
@@ -137,43 +137,62 @@
     {
       "position": 8,
       "team": {
-        "id": 65,
-        "name": "Manchester City FC",
-        "shortName": "Man City",
-        "tla": "MCI",
-        "crest": "https://crests.football-data.org/65.png"
-      },
-      "playedGames": 5,
-      "won": 3,
-      "draw": 1,
-      "lost": 1,
-      "points": 10,
-      "goalsFor": 14,
-      "goalsAgainst": 9,
-      "goalDifference": 5,
-      "form": null
-    },
-    {
-      "position": 9,
-      "team": {
         "id": 498,
         "name": "Sporting Clube de Portugal",
         "shortName": "Sporting CP",
         "tla": "SPO",
         "crest": "https://crests.football-data.org/498.png"
       },
-      "playedGames": 5,
+      "playedGames": 6,
       "won": 3,
-      "draw": 1,
+      "draw": 2,
       "lost": 1,
-      "points": 10,
+      "points": 11,
       "goalsFor": 10,
       "goalsAgainst": 6,
       "goalDifference": 4,
       "form": null
     },
     {
+      "position": 9,
+      "team": {
+        "id": 58,
+        "name": "Aston Villa FC",
+        "shortName": "Aston Villa",
+        "tla": "AVL",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "playedGames": 6,
+      "won": 3,
+      "draw": 1,
+      "lost": 2,
+      "points": 10,
+      "goalsFor": 13,
+      "goalsAgainst": 8,
+      "goalDifference": 5,
+      "form": null
+    },
+    {
       "position": 10,
+      "team": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "shortName": "Man City",
+        "tla": "MCI",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "playedGames": 6,
+      "won": 3,
+      "draw": 1,
+      "lost": 2,
+      "points": 10,
+      "goalsFor": 15,
+      "goalsAgainst": 11,
+      "goalDifference": 4,
+      "form": null
+    },
+    {
+      "position": 11,
       "team": {
         "id": 4,
         "name": "Borussia Dortmund",
@@ -192,26 +211,26 @@
       "form": null
     },
     {
-      "position": 11,
+      "position": 12,
       "team": {
-        "id": 58,
-        "name": "Aston Villa FC",
-        "shortName": "Aston Villa",
-        "tla": "AVL",
-        "crest": "https://crests.football-data.org/58.png"
+        "id": 610,
+        "name": "Galatasaray SK",
+        "shortName": "Galatasaray",
+        "tla": "GAL",
+        "crest": "https://crests.football-data.org/610.png"
       },
-      "playedGames": 5,
+      "playedGames": 6,
       "won": 3,
-      "draw": 0,
+      "draw": 1,
       "lost": 2,
-      "points": 9,
+      "points": 10,
       "goalsFor": 12,
-      "goalsAgainst": 7,
-      "goalDifference": 5,
+      "goalsAgainst": 12,
+      "goalDifference": 0,
       "form": null
     },
     {
-      "position": 12,
+      "position": 13,
       "team": {
         "id": 108,
         "name": "FC Internazionale Milano",
@@ -230,7 +249,7 @@
       "form": null
     },
     {
-      "position": 13,
+      "position": 14,
       "team": {
         "id": 851,
         "name": "Club Brugge KV",
@@ -238,37 +257,37 @@
         "tla": "BRU",
         "crest": "https://crests.football-data.org/851.png"
       },
-      "playedGames": 5,
+      "playedGames": 6,
       "won": 3,
       "draw": 0,
-      "lost": 2,
+      "lost": 3,
       "points": 9,
-      "goalsFor": 11,
-      "goalsAgainst": 10,
-      "goalDifference": 1,
-      "form": null
-    },
-    {
-      "position": 14,
-      "team": {
-        "id": 610,
-        "name": "Galatasaray SK",
-        "shortName": "Galatasaray",
-        "tla": "GAL",
-        "crest": "https://crests.football-data.org/610.png"
-      },
-      "playedGames": 5,
-      "won": 3,
-      "draw": 0,
-      "lost": 2,
-      "points": 9,
-      "goalsFor": 9,
-      "goalsAgainst": 9,
+      "goalsFor": 12,
+      "goalsAgainst": 12,
       "goalDifference": 0,
       "form": null
     },
     {
       "position": 15,
+      "team": {
+        "id": 94,
+        "name": "Villarreal CF",
+        "shortName": "Villarreal",
+        "tla": "VIL",
+        "crest": "https://crests.football-data.org/94.png"
+      },
+      "playedGames": 6,
+      "won": 3,
+      "draw": 0,
+      "lost": 3,
+      "points": 9,
+      "goalsFor": 13,
+      "goalsAgainst": 16,
+      "goalDifference": -3,
+      "form": null
+    },
+    {
+      "position": 16,
       "team": {
         "id": 5,
         "name": "FC Bayern München",
@@ -276,18 +295,37 @@
         "tla": "FCB",
         "crest": "https://crests.football-data.org/5.png"
       },
-      "playedGames": 5,
+      "playedGames": 6,
       "won": 2,
       "draw": 2,
-      "lost": 1,
+      "lost": 2,
       "points": 8,
-      "goalsFor": 13,
-      "goalsAgainst": 7,
-      "goalDifference": 6,
+      "goalsFor": 16,
+      "goalsAgainst": 12,
+      "goalDifference": 4,
       "form": null
     },
     {
-      "position": 16,
+      "position": 17,
+      "team": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "shortName": "Man United",
+        "tla": "MUN",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "playedGames": 6,
+      "won": 2,
+      "draw": 2,
+      "lost": 2,
+      "points": 8,
+      "goalsFor": 11,
+      "goalsAgainst": 11,
+      "goalDifference": 0,
+      "form": null
+    },
+    {
+      "position": 18,
       "team": {
         "id": 613,
         "name": "Fenerbahçe SK",
@@ -306,7 +344,7 @@
       "form": null
     },
     {
-      "position": 17,
+      "position": 19,
       "team": {
         "id": 10,
         "name": "VfB Stuttgart",
@@ -325,7 +363,7 @@
       "form": null
     },
     {
-      "position": 18,
+      "position": 20,
       "team": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -344,26 +382,64 @@
       "form": null
     },
     {
-      "position": 19,
+      "position": 21,
       "team": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "shortName": "Man United",
-        "tla": "MUN",
-        "crest": "https://crests.football-data.org/66.png"
+        "id": 5720,
+        "name": "Viking FK",
+        "shortName": "Viking",
+        "tla": "VIK",
+        "crest": "https://crests.football-data.org/5720.png"
       },
-      "playedGames": 5,
+      "playedGames": 6,
       "won": 2,
       "draw": 1,
-      "lost": 2,
+      "lost": 3,
       "points": 7,
-      "goalsFor": 10,
-      "goalsAgainst": 10,
-      "goalDifference": 0,
+      "goalsFor": 12,
+      "goalsAgainst": 14,
+      "goalDifference": -2,
       "form": null
     },
     {
-      "position": 20,
+      "position": 22,
+      "team": {
+        "id": 113,
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "tla": "NAP",
+        "crest": "https://crests.football-data.org/113.png"
+      },
+      "playedGames": 6,
+      "won": 2,
+      "draw": 1,
+      "lost": 3,
+      "points": 7,
+      "goalsFor": 10,
+      "goalsAgainst": 14,
+      "goalDifference": -4,
+      "form": null
+    },
+    {
+      "position": 23,
+      "team": {
+        "id": 721,
+        "name": "RB Leipzig",
+        "shortName": "RB Leipzig",
+        "tla": "RBL",
+        "crest": "https://crests.football-data.org/721.png"
+      },
+      "playedGames": 6,
+      "won": 2,
+      "draw": 1,
+      "lost": 3,
+      "points": 7,
+      "goalsFor": 9,
+      "goalsAgainst": 13,
+      "goalDifference": -4,
+      "form": null
+    },
+    {
+      "position": 24,
       "team": {
         "id": 5721,
         "name": "FK Bodø/Glimt",
@@ -382,7 +458,26 @@
       "form": null
     },
     {
-      "position": 21,
+      "position": 25,
+      "team": {
+        "id": 100,
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "tla": "ROM",
+        "crest": "https://crests.football-data.org/100.png"
+      },
+      "playedGames": 6,
+      "won": 1,
+      "draw": 3,
+      "lost": 2,
+      "points": 6,
+      "goalsFor": 12,
+      "goalsAgainst": 10,
+      "goalDifference": 2,
+      "form": null
+    },
+    {
+      "position": 26,
       "team": {
         "id": 2016,
         "name": "LASK Linz",
@@ -401,7 +496,7 @@
       "form": null
     },
     {
-      "position": 22,
+      "position": 27,
       "team": {
         "id": 503,
         "name": "FC Porto",
@@ -420,64 +515,7 @@
       "form": null
     },
     {
-      "position": 23,
-      "team": {
-        "id": 721,
-        "name": "RB Leipzig",
-        "shortName": "RB Leipzig",
-        "tla": "RBL",
-        "crest": "https://crests.football-data.org/721.png"
-      },
-      "playedGames": 5,
-      "won": 2,
-      "draw": 0,
-      "lost": 3,
-      "points": 6,
-      "goalsFor": 8,
-      "goalsAgainst": 12,
-      "goalDifference": -4,
-      "form": null
-    },
-    {
-      "position": 24,
-      "team": {
-        "id": 94,
-        "name": "Villarreal CF",
-        "shortName": "Villarreal",
-        "tla": "VIL",
-        "crest": "https://crests.football-data.org/94.png"
-      },
-      "playedGames": 5,
-      "won": 2,
-      "draw": 0,
-      "lost": 3,
-      "points": 6,
-      "goalsFor": 9,
-      "goalsAgainst": 14,
-      "goalDifference": -5,
-      "form": null
-    },
-    {
-      "position": 25,
-      "team": {
-        "id": 100,
-        "name": "AS Roma",
-        "shortName": "Roma",
-        "tla": "ROM",
-        "crest": "https://crests.football-data.org/100.png"
-      },
-      "playedGames": 5,
-      "won": 1,
-      "draw": 2,
-      "lost": 2,
-      "points": 5,
-      "goalsFor": 12,
-      "goalsAgainst": 10,
-      "goalDifference": 2,
-      "form": null
-    },
-    {
-      "position": 26,
+      "position": 28,
       "team": {
         "id": 1887,
         "name": "FK Shakhtar Donetsk",
@@ -496,45 +534,26 @@
       "form": null
     },
     {
-      "position": 27,
+      "position": 29,
       "team": {
-        "id": 5720,
-        "name": "Viking FK",
-        "shortName": "Viking",
-        "tla": "VIK",
-        "crest": "https://crests.football-data.org/5720.png"
+        "id": 930,
+        "name": "SK Slavia Praha",
+        "shortName": "Slavia Praha",
+        "tla": "SLP",
+        "crest": "https://crests.football-data.org/930.png"
       },
-      "playedGames": 5,
+      "playedGames": 6,
       "won": 1,
       "draw": 1,
-      "lost": 3,
+      "lost": 4,
       "points": 4,
-      "goalsFor": 9,
-      "goalsAgainst": 12,
+      "goalsFor": 10,
+      "goalsAgainst": 13,
       "goalDifference": -3,
       "form": null
     },
     {
-      "position": 28,
-      "team": {
-        "id": 113,
-        "name": "SSC Napoli",
-        "shortName": "Napoli",
-        "tla": "NAP",
-        "crest": "https://crests.football-data.org/113.png"
-      },
-      "playedGames": 5,
-      "won": 1,
-      "draw": 1,
-      "lost": 3,
-      "points": 4,
-      "goalsFor": 8,
-      "goalsAgainst": 13,
-      "goalDifference": -5,
-      "form": null
-    },
-    {
-      "position": 29,
+      "position": 30,
       "team": {
         "id": 521,
         "name": "Lille OSC",
@@ -553,7 +572,7 @@
       "form": null
     },
     {
-      "position": 30,
+      "position": 31,
       "team": {
         "id": 674,
         "name": "PSV",
@@ -572,7 +591,7 @@
       "form": null
     },
     {
-      "position": 31,
+      "position": 32,
       "team": {
         "id": 1899,
         "name": "PAE AEK",
@@ -580,18 +599,18 @@
         "tla": "AEK",
         "crest": "https://crests.football-data.org/1899.png"
       },
-      "playedGames": 5,
+      "playedGames": 6,
       "won": 1,
-      "draw": 0,
+      "draw": 1,
       "lost": 4,
-      "points": 3,
-      "goalsFor": 5,
-      "goalsAgainst": 12,
+      "points": 4,
+      "goalsFor": 8,
+      "goalsAgainst": 15,
       "goalDifference": -7,
       "form": null
     },
     {
-      "position": 32,
+      "position": 33,
       "team": {
         "id": 675,
         "name": "Feyenoord Rotterdam",
@@ -599,18 +618,18 @@
         "tla": "FEY",
         "crest": "https://crests.football-data.org/675.png"
       },
-      "playedGames": 5,
+      "playedGames": 6,
       "won": 1,
       "draw": 0,
-      "lost": 4,
+      "lost": 5,
       "points": 3,
-      "goalsFor": 4,
-      "goalsAgainst": 12,
-      "goalDifference": -8,
+      "goalsFor": 6,
+      "goalsAgainst": 15,
+      "goalDifference": -9,
       "form": null
     },
     {
-      "position": 33,
+      "position": 34,
       "team": {
         "id": 10233,
         "name": "Sabah FK",
@@ -618,18 +637,18 @@
         "tla": "SAB",
         "crest": "https://crests.football-data.org/10233.png"
       },
-      "playedGames": 5,
+      "playedGames": 6,
       "won": 1,
       "draw": 0,
-      "lost": 4,
+      "lost": 5,
       "points": 3,
-      "goalsFor": 5,
-      "goalsAgainst": 14,
-      "goalDifference": -9,
+      "goalsFor": 7,
+      "goalsAgainst": 18,
+      "goalDifference": -11,
       "form": null
     },
     {
-      "position": 34,
+      "position": 35,
       "team": {
         "id": 546,
         "name": "Racing Club de Lens",
@@ -645,25 +664,6 @@
       "goalsFor": 5,
       "goalsAgainst": 19,
       "goalDifference": -14,
-      "form": null
-    },
-    {
-      "position": 35,
-      "team": {
-        "id": 930,
-        "name": "SK Slavia Praha",
-        "shortName": "Slavia Praha",
-        "tla": "SLP",
-        "crest": "https://crests.football-data.org/930.png"
-      },
-      "playedGames": 5,
-      "won": 0,
-      "draw": 1,
-      "lost": 4,
-      "points": 1,
-      "goalsFor": 5,
-      "goalsAgainst": 10,
-      "goalDifference": -5,
       "form": null
     },
     {
@@ -687,6 +687,231 @@
     }
   ],
   "lastResults": [
+    {
+      "id": 575415,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeam": {
+        "id": 81,
+        "name": "FC Barcelona",
+        "shortName": "Barça",
+        "tla": "FCB",
+        "crest": "https://crests.football-data.org/81.png"
+      },
+      "awayTeam": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "shortName": "Man City",
+        "tla": "MCI",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "winner": "HOME_TEAM"
+      }
+    },
+    {
+      "id": 575416,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeam": {
+        "id": 58,
+        "name": "Aston Villa FC",
+        "shortName": "Aston Villa",
+        "tla": "AVL",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "awayTeam": {
+        "id": 524,
+        "name": "Paris Saint-Germain FC",
+        "shortName": "PSG",
+        "tla": "PSG",
+        "crest": "https://crests.football-data.org/524.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "winner": "DRAW"
+      }
+    },
+    {
+      "id": 575417,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeam": {
+        "id": 5,
+        "name": "FC Bayern München",
+        "shortName": "Bayern",
+        "tla": "FCB",
+        "crest": "https://crests.football-data.org/5.png"
+      },
+      "awayTeam": {
+        "id": 930,
+        "name": "SK Slavia Praha",
+        "shortName": "Slavia Praha",
+        "tla": "SLP",
+        "crest": "https://crests.football-data.org/930.png"
+      },
+      "score": {
+        "home": 3,
+        "away": 5,
+        "winner": "AWAY_TEAM"
+      }
+    },
+    {
+      "id": 575418,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeam": {
+        "id": 113,
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "tla": "NAP",
+        "crest": "https://crests.football-data.org/113.png"
+      },
+      "awayTeam": {
+        "id": 851,
+        "name": "Club Brugge KV",
+        "shortName": "Club Brugge",
+        "tla": "BRU",
+        "crest": "https://crests.football-data.org/851.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "winner": "HOME_TEAM"
+      }
+    },
+    {
+      "id": 575419,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeam": {
+        "id": 100,
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "tla": "ROM",
+        "crest": "https://crests.football-data.org/100.png"
+      },
+      "awayTeam": {
+        "id": 498,
+        "name": "Sporting Clube de Portugal",
+        "shortName": "Sporting CP",
+        "tla": "SPO",
+        "crest": "https://crests.football-data.org/498.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "winner": "DRAW"
+      }
+    },
+    {
+      "id": 575420,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeam": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "shortName": "Man United",
+        "tla": "MUN",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "awayTeam": {
+        "id": 721,
+        "name": "RB Leipzig",
+        "shortName": "RB Leipzig",
+        "tla": "RBL",
+        "crest": "https://crests.football-data.org/721.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "winner": "DRAW"
+      }
+    },
+    {
+      "id": 575421,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeam": {
+        "id": 1899,
+        "name": "PAE AEK",
+        "shortName": "PAE AEK",
+        "tla": "AEK",
+        "crest": "https://crests.football-data.org/1899.png"
+      },
+      "awayTeam": {
+        "id": 610,
+        "name": "Galatasaray SK",
+        "shortName": "Galatasaray",
+        "tla": "GAL",
+        "crest": "https://crests.football-data.org/610.png"
+      },
+      "score": {
+        "home": 3,
+        "away": 3,
+        "winner": "DRAW"
+      }
+    },
+    {
+      "id": 575413,
+      "utcDate": "2026-12-08T17:45:00Z",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeam": {
+        "id": 94,
+        "name": "Villarreal CF",
+        "shortName": "Villarreal",
+        "tla": "VIL",
+        "crest": "https://crests.football-data.org/94.png"
+      },
+      "awayTeam": {
+        "id": 10233,
+        "name": "Sabah FK",
+        "shortName": "Sabah FK",
+        "tla": "SAB",
+        "crest": "https://crests.football-data.org/10233.png"
+      },
+      "score": {
+        "home": 4,
+        "away": 2,
+        "winner": "HOME_TEAM"
+      }
+    },
+    {
+      "id": 575414,
+      "utcDate": "2026-12-08T17:45:00Z",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeam": {
+        "id": 5720,
+        "name": "Viking FK",
+        "shortName": "Viking",
+        "tla": "VIK",
+        "crest": "https://crests.football-data.org/5720.png"
+      },
+      "awayTeam": {
+        "id": 675,
+        "name": "Feyenoord Rotterdam",
+        "shortName": "Feyenoord",
+        "tla": "FEY",
+        "crest": "https://crests.football-data.org/675.png"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "winner": "HOME_TEAM"
+      }
+    },
     {
       "id": 575406,
       "utcDate": "2026-11-25T20:00:00Z",
@@ -2939,231 +3164,6 @@
     }
   ],
   "nextFixtures": [
-    {
-      "id": 575413,
-      "utcDate": "2026-12-08T17:45:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "homeTeam": {
-        "id": 94,
-        "name": "Villarreal CF",
-        "shortName": "Villarreal",
-        "tla": "VIL",
-        "crest": "https://crests.football-data.org/94.png"
-      },
-      "awayTeam": {
-        "id": 10233,
-        "name": "Sabah FK",
-        "shortName": "Sabah FK",
-        "tla": "SAB",
-        "crest": "https://crests.football-data.org/10233.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      }
-    },
-    {
-      "id": 575414,
-      "utcDate": "2026-12-08T17:45:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "homeTeam": {
-        "id": 5720,
-        "name": "Viking FK",
-        "shortName": "Viking",
-        "tla": "VIK",
-        "crest": "https://crests.football-data.org/5720.png"
-      },
-      "awayTeam": {
-        "id": 675,
-        "name": "Feyenoord Rotterdam",
-        "shortName": "Feyenoord",
-        "tla": "FEY",
-        "crest": "https://crests.football-data.org/675.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      }
-    },
-    {
-      "id": 575415,
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "homeTeam": {
-        "id": 81,
-        "name": "FC Barcelona",
-        "shortName": "Barça",
-        "tla": "FCB",
-        "crest": "https://crests.football-data.org/81.png"
-      },
-      "awayTeam": {
-        "id": 65,
-        "name": "Manchester City FC",
-        "shortName": "Man City",
-        "tla": "MCI",
-        "crest": "https://crests.football-data.org/65.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      }
-    },
-    {
-      "id": 575416,
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "homeTeam": {
-        "id": 58,
-        "name": "Aston Villa FC",
-        "shortName": "Aston Villa",
-        "tla": "AVL",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "awayTeam": {
-        "id": 524,
-        "name": "Paris Saint-Germain FC",
-        "shortName": "PSG",
-        "tla": "PSG",
-        "crest": "https://crests.football-data.org/524.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      }
-    },
-    {
-      "id": 575417,
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "homeTeam": {
-        "id": 5,
-        "name": "FC Bayern München",
-        "shortName": "Bayern",
-        "tla": "FCB",
-        "crest": "https://crests.football-data.org/5.png"
-      },
-      "awayTeam": {
-        "id": 930,
-        "name": "SK Slavia Praha",
-        "shortName": "Slavia Praha",
-        "tla": "SLP",
-        "crest": "https://crests.football-data.org/930.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      }
-    },
-    {
-      "id": 575418,
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "homeTeam": {
-        "id": 113,
-        "name": "SSC Napoli",
-        "shortName": "Napoli",
-        "tla": "NAP",
-        "crest": "https://crests.football-data.org/113.png"
-      },
-      "awayTeam": {
-        "id": 851,
-        "name": "Club Brugge KV",
-        "shortName": "Club Brugge",
-        "tla": "BRU",
-        "crest": "https://crests.football-data.org/851.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      }
-    },
-    {
-      "id": 575419,
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "homeTeam": {
-        "id": 100,
-        "name": "AS Roma",
-        "shortName": "Roma",
-        "tla": "ROM",
-        "crest": "https://crests.football-data.org/100.png"
-      },
-      "awayTeam": {
-        "id": 498,
-        "name": "Sporting Clube de Portugal",
-        "shortName": "Sporting CP",
-        "tla": "SPO",
-        "crest": "https://crests.football-data.org/498.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      }
-    },
-    {
-      "id": 575420,
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "homeTeam": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "shortName": "Man United",
-        "tla": "MUN",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "awayTeam": {
-        "id": 721,
-        "name": "RB Leipzig",
-        "shortName": "RB Leipzig",
-        "tla": "RBL",
-        "crest": "https://crests.football-data.org/721.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      }
-    },
-    {
-      "id": 575421,
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "homeTeam": {
-        "id": 1899,
-        "name": "PAE AEK",
-        "shortName": "PAE AEK",
-        "tla": "AEK",
-        "crest": "https://crests.football-data.org/1899.png"
-      },
-      "awayTeam": {
-        "id": 610,
-        "name": "Galatasaray SK",
-        "shortName": "Galatasaray",
-        "tla": "GAL",
-        "crest": "https://crests.football-data.org/610.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      }
-    },
     {
       "id": 575422,
       "utcDate": "2026-12-09T17:45:00Z",
