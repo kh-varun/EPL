@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T01:23:13.676Z",
+  "fetchedAt": "2026-12-15T12:15:34.428Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -6380,6 +6380,55 @@
           "extraMinute": null,
           "ownGoal": false,
           "penalty": false
+        }
+      ]
+    },
+    "560684": {
+      "utcDate": "2026-12-14T20:00:00Z",
+      "homeTeamId": 322,
+      "awayTeamId": 73,
+      "stats": {
+        "73": {
+          "shots": 21,
+          "shotsOnTarget": 6,
+          "possession": 79.6,
+          "passes": 682,
+          "passAccuracy": 0.9,
+          "fouls": 9,
+          "corners": 12,
+          "offsides": 0,
+          "yellowCards": 3,
+          "redCards": 0
+        },
+        "322": {
+          "shots": 11,
+          "shotsOnTarget": 5,
+          "possession": 20.4,
+          "passes": 170,
+          "passAccuracy": 0.6,
+          "fouls": 14,
+          "corners": 5,
+          "offsides": 2,
+          "yellowCards": 4,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 322,
+          "player": "Antonín Kinsky",
+          "minute": 10,
+          "extraMinute": null,
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "teamId": 322,
+          "player": "Oliver McBurnie",
+          "minute": 21,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": true
         }
       ]
     },
