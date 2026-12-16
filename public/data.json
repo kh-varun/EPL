@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T12:15:33.743Z",
+  "fetchedAt": "2026-12-16T21:37:54.276Z",
   "standings": [
     {
       "position": 1,
@@ -4159,7 +4159,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560692,
@@ -4185,7 +4185,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560696,
@@ -4211,7 +4211,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560698,
@@ -4237,7 +4237,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560700,
@@ -4263,7 +4263,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "NBC"
     },
     {
       "id": 560693,
@@ -4289,7 +4289,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560694,
@@ -4315,7 +4315,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560697,
@@ -4341,7 +4341,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560699,
@@ -4367,7 +4367,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "NBC"
     },
     {
       "id": 560701,
@@ -4393,7 +4393,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560702,
@@ -10118,138 +10118,130 @@
   ],
   "headlines": [
     {
-      "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
-      "link": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
-      "pubDate": "Fri, 25 Dec 2026 15:36:25 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
+      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 20:49:20 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "Arsenal equal unwanted 63-year record as winless run goes on",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 10 Dec 2026 00:19:27 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf59/live/0490cd20-f422-11f1-aaf7-6bec4169eade.jpg",
+      "title": "Vrancken demands 'top level' as Hearts enter defining four days",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 19:54:15 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5448/live/036cbe10-f989-11f1-8ec8-a5714a53bc30.jpg",
+      "source": "BBC Sport",
+      "teams": []
+    },
+    {
+      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 19:05:54 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg",
+      "source": "BBC Sport",
+      "teams": [
+        65
+      ]
+    },
+    {
+      "title": "Watford owner Pozzo in talks to sell Championship club",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 17:59:05 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png",
+      "source": "BBC Sport",
+      "teams": []
+    },
+    {
+      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 17:57:44 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg",
+      "source": "BBC Sport",
+      "teams": []
+    },
+    {
+      "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
+      "link": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 17:52:08 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f354/live/0ddac640-f974-11f1-b462-6bbda1ac84cb.jpg",
+      "source": "BBC Sport",
+      "teams": []
+    },
+    {
+      "title": "Arsenal agree deal to appoint Cushing as manager",
+      "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 17:22:44 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
       "source": "BBC Sport",
       "teams": [
         57
       ]
     },
     {
-      "title": "How Liverpool's comeback kings were dethroned",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 10 Dec 2026 00:18:14 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg",
-      "source": "BBC Sport",
-      "teams": [
-        64
-      ]
-    },
-    {
-      "title": "What went wrong for Liverpool late on against Porto?",
-      "link": "https://www.bbc.co.uk/sport/videos/cwz0k20kkmzzo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 23:42:00 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18dc/live/17bb8dc0-f429-11f1-a177-cdd300155b36.jpg",
-      "source": "BBC Sport",
-      "teams": [
-        64
-      ]
-    },
-    {
-      "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 23:24:53 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg",
+      "title": "Does being bottom of Premiership at Christmas mean you're doomed?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 16:40:52 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3e8/live/6f1c7ca0-f96f-11f1-b71d-2b58b566d9bd.png",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "Should Konsa be benched? And will Arsenal finish in the top eight?",
-      "link": "https://www.bbc.co.uk/sounds/play/p0psdt8v?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 23:22:00 GMT",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
+      "title": "Fifa to revamp Peace Prize after Trump controversy",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 16:06:39 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg",
+      "source": "BBC Sport",
+      "teams": []
+    },
+    {
+      "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 16:05:17 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg",
+      "source": "BBC Sport",
+      "teams": []
+    },
+    {
+      "title": "Dundee won't rush finding Pressley's successor - Longwell",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 15:54:07 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/04c20d50-f967-11f1-aa4a-73337801dd7a.jpg",
+      "source": "BBC Sport",
+      "teams": []
+    },
+    {
+      "title": "Arsenal won title despite most injuries in Europe",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 15:00:09 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
       "source": "BBC Sport",
       "teams": [
         57
       ]
     },
     {
-      "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 23:17:37 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc0f/live/d072e000-f426-11f1-a177-cdd300155b36.jpg",
-      "source": "BBC Sport",
-      "teams": [
-        57
-      ]
-    },
-    {
-      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 22:40:46 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f54/live/a4976550-f412-11f1-a177-cdd300155b36.png",
-      "source": "BBC Sport",
-      "teams": [
-        57
-      ]
-    },
-    {
-      "title": "Pepi nets late equaliser as PSV hold Atletico",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cwyvd19p94geo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 22:30:10 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46e6/live/86276bd0-f41f-11f1-a11e-7d1d67700488.jpg",
+      "title": "When is the EFL Cup semi-final draw?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 14:02:39 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71fa/live/dc712160-a09c-11f1-8a1f-314a01485cf4.jpg",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "Liverpool stunned as Porto fight back to win at Anfield",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 22:26:09 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eba7/live/eae553d0-f41e-11f1-a11e-7d1d67700488.jpg",
+      "title": "Man City will still qualify for Europe if they win EFL Cup",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 13:25:47 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc19/live/c8b98c30-f94c-11f1-91f0-89536d3253f4.jpg",
       "source": "BBC Sport",
       "teams": [
-        64
+        65
       ]
     },
     {
-      "title": "Beier scores stoppage-time winner as Dortmund beat Inter",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 22:21:31 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848c/live/d81af3f0-f41d-11f1-a11e-7d1d67700488.jpg",
-      "source": "BBC Sport",
-      "teams": []
-    },
-    {
-      "title": "AEK Athens strike late to grab dramatic draw against Galatasaray",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cr1ewq9ppw6qo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 22:19:05 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3852/live/3a6a6cb0-f35c-11f1-99b6-a35a62fa4264.jpg",
-      "source": "BBC Sport",
-      "teams": []
-    },
-    {
-      "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 22:17:22 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37a3/live/23bcaa50-f41a-11f1-a177-cdd300155b36.jpg",
-      "source": "BBC Sport",
-      "teams": [
-        57
-      ]
-    },
-    {
-      "title": "Hojlund and De Bruyne score as Napoli seal vital win against Brugge",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cm1j67klpg04o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 22:08:02 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1e7/live/7a23df50-f35f-11f1-99a1-253766e7ad8b.jpg",
-      "source": "BBC Sport",
-      "teams": []
-    },
-    {
-      "title": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cw772meljzyno?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 22:05:16 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc50/live/c88df6c0-f356-11f1-99a1-253766e7ad8b.jpg",
+      "title": "Sorrow & joy - why Notts' new badge ideas are causing a stir",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckregy41np91o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 13:23:56 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4250/live/cad662a0-f955-11f1-b36e-f5b06db2f034.png",
       "source": "BBC Sport",
       "teams": []
     }
@@ -10999,6 +10991,13 @@
     "63": {
       "coach": "Arbeloa",
       "squad": [
+        {
+          "id": 304751,
+          "name": "Dan Casey",
+          "position": null,
+          "dateOfBirth": "2006-11-18",
+          "nationality": "England"
+        },
         {
           "id": 304210,
           "name": "Dino Kaiser",
@@ -11797,6 +11796,13 @@
       "coach": "Matthias Jaissle",
       "squad": [
         {
+          "id": 304753,
+          "name": "Afner Cá",
+          "position": null,
+          "dateOfBirth": "2007-07-08",
+          "nationality": "Guinea-Bissau"
+        },
+        {
           "id": 3310,
           "name": "Nick Pope",
           "position": "Goalkeeper",
@@ -11976,6 +11982,13 @@
     "71": {
       "coach": "Regis Le Bris",
       "squad": [
+        {
+          "id": 304718,
+          "name": "Archie Lightfoot",
+          "position": null,
+          "dateOfBirth": "2008-01-01",
+          "nationality": "England"
+        },
         {
           "id": 304337,
           "name": "Joe Cowan",
