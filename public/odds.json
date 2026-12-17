@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T13:37:54.193Z",
+  "fetchedAt": "2026-12-17T18:39:38.231Z",
   "odds": {
     "560692": {
       "eventTicker": "KXEPLGAME-26DEC19LEEFUL",
@@ -139,7 +139,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec20arsmun",
       "home": {
         "label": "Arsenal",
-        "probability": 71,
+        "probability": 70,
         "ticker": "KXEPLGAME-26DEC20ARSMUN-ARS"
       },
       "away": {
@@ -163,7 +163,7 @@
       },
       "away": {
         "label": "Tottenham",
-        "probability": 23,
+        "probability": 24,
         "ticker": "KXEPLGAME-26DEC19LFCTOT-TOT"
       },
       "draw": {
@@ -177,12 +177,12 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec21cfcavl",
       "home": {
         "label": "Chelsea",
-        "probability": 48,
+        "probability": 49,
         "ticker": "KXEPLGAME-26DEC21CFCAVL-CFC"
       },
       "away": {
         "label": "Aston Villa",
-        "probability": 28,
+        "probability": 27,
         "ticker": "KXEPLGAME-26DEC21CFCAVL-AVL"
       },
       "draw": {
@@ -196,12 +196,12 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec26avllee",
       "home": {
         "label": "Aston Villa",
-        "probability": 43,
+        "probability": 42,
         "ticker": "KXEPLGAME-26DEC26AVLLEE-AVL"
       },
       "away": {
         "label": "Leeds United",
-        "probability": 31,
+        "probability": 32,
         "ticker": "KXEPLGAME-26DEC26AVLLEE-LEE"
       },
       "draw": {
@@ -410,7 +410,7 @@
       },
       "away": {
         "label": "Brentford",
-        "probability": 52,
+        "probability": 53,
         "ticker": "KXEPLGAME-26DEC30COVBRE-BRE"
       },
       "draw": {
@@ -429,7 +429,7 @@
       },
       "away": {
         "label": "Liverpool",
-        "probability": 43,
+        "probability": 45,
         "ticker": "KXEPLGAME-26DEC30AVLLFC-LFC"
       },
       "draw": {
@@ -524,7 +524,7 @@
       },
       "away": {
         "label": "Brighton Hove",
-        "probability": 37,
+        "probability": 39,
         "ticker": "KXEPLGAME-26DEC29TOTBRI-BRI"
       },
       "draw": {
