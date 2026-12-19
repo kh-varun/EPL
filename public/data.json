@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T17:48:29.386Z",
+  "fetchedAt": "2026-12-19T20:34:22.199Z",
   "standings": [
     {
       "position": 1,
@@ -42,6 +42,25 @@
     {
       "position": 3,
       "team": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "playedGames": 16,
+      "won": 8,
+      "draw": 5,
+      "lost": 3,
+      "points": 29,
+      "goalsFor": 23,
+      "goalsAgainst": 16,
+      "goalDifference": 7,
+      "form": null
+    },
+    {
+      "position": 4,
+      "team": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
         "shortName": "Brighton Hove",
@@ -59,7 +78,7 @@
       "form": null
     },
     {
-      "position": 4,
+      "position": 5,
       "team": {
         "id": 341,
         "name": "Leeds United FC",
@@ -75,25 +94,6 @@
       "goalsFor": 22,
       "goalsAgainst": 12,
       "goalDifference": 10,
-      "form": null
-    },
-    {
-      "position": 5,
-      "team": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "shortName": "Liverpool",
-        "tla": "LIV",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "playedGames": 16,
-      "won": 7,
-      "draw": 6,
-      "lost": 3,
-      "points": 27,
-      "goalsFor": 21,
-      "goalsAgainst": 15,
-      "goalDifference": 6,
       "form": null
     },
     {
@@ -221,12 +221,12 @@
       },
       "playedGames": 16,
       "won": 5,
-      "draw": 6,
-      "lost": 5,
-      "points": 21,
-      "goalsFor": 16,
-      "goalsAgainst": 15,
-      "goalDifference": 1,
+      "draw": 5,
+      "lost": 6,
+      "points": 20,
+      "goalsFor": 17,
+      "goalsAgainst": 17,
+      "goalDifference": 0,
       "form": null
     },
     {
@@ -383,6 +383,31 @@
     }
   ],
   "lastResults": [
+    {
+      "id": 560700,
+      "utcDate": "2026-12-19T17:30:00Z",
+      "status": "FINISHED",
+      "matchday": 16,
+      "homeTeam": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "awayTeam": {
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "shortName": "Tottenham",
+        "tla": "TOT",
+        "crest": "https://crests.football-data.org/73.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "winner": "HOME_TEAM"
+      }
+    },
     {
       "id": 560692,
       "utcDate": "2026-12-19T15:00:00Z",
@@ -4235,32 +4260,6 @@
     }
   ],
   "nextFixtures": [
-    {
-      "id": 560700,
-      "utcDate": "2026-12-19T17:30:00Z",
-      "status": "IN_PLAY",
-      "matchday": 16,
-      "homeTeam": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "shortName": "Liverpool",
-        "tla": "LIV",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "awayTeam": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "shortName": "Tottenham",
-        "tla": "TOT",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0,
-        "winner": "DRAW"
-      },
-      "broadcast": "NBC"
-    },
     {
       "id": 560693,
       "utcDate": "2026-12-20T14:00:00Z",

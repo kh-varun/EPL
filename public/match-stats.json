@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T17:48:29.682Z",
+  "fetchedAt": "2026-12-19T20:34:22.690Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -6929,6 +6929,63 @@
           "teamId": 67,
           "player": "Matias Fernandez-Pardo",
           "minute": 57,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560700": {
+      "utcDate": "2026-12-19T17:30:00Z",
+      "homeTeamId": 64,
+      "awayTeamId": 73,
+      "stats": {
+        "64": {
+          "shots": 21,
+          "shotsOnTarget": 7,
+          "possession": 47,
+          "passes": 431,
+          "passAccuracy": 0.8,
+          "fouls": 13,
+          "corners": 7,
+          "offsides": 2,
+          "yellowCards": 4,
+          "redCards": 0
+        },
+        "73": {
+          "shots": 18,
+          "shotsOnTarget": 7,
+          "possession": 53,
+          "passes": 479,
+          "passAccuracy": 0.9,
+          "fouls": 13,
+          "corners": 5,
+          "offsides": 1,
+          "yellowCards": 3,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 64,
+          "player": "Cody Gakpo",
+          "minute": 37,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 73,
+          "player": "James Maddison",
+          "minute": 55,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 64,
+          "player": "Cody Gakpo",
+          "minute": 83,
           "extraMinute": null,
           "ownGoal": false,
           "penalty": false

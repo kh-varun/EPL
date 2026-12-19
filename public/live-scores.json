@@ -1,15 +1,4 @@
 {
-  "fetchedAt": "2026-12-19T17:48:29.684Z",
-  "matches": {
-    "560700": {
-      "status": "IN_PLAY",
-      "utcDate": "2026-12-19T17:30:00Z",
-      "homeTeamId": 64,
-      "awayTeamId": 73,
-      "score": {
-        "home": 0,
-        "away": 0
-      }
-    }
-  }
+  "fetchedAt": "2026-12-19T20:34:22.692Z",
+  "matches": {}
 }
