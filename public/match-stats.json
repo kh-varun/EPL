@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T12:15:34.428Z",
+  "fetchedAt": "2026-12-19T17:48:29.682Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -6856,6 +6856,79 @@
           "teamId": 402,
           "player": "Keane Lewis-Potter",
           "minute": 12,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560695": {
+      "utcDate": "2026-12-19T12:30:00Z",
+      "homeTeamId": 402,
+      "awayTeamId": 67,
+      "stats": {
+        "67": {
+          "shots": 19,
+          "shotsOnTarget": 10,
+          "possession": 57.1,
+          "passes": 443,
+          "passAccuracy": 0.8,
+          "fouls": 7,
+          "corners": 8,
+          "offsides": 4,
+          "yellowCards": 4,
+          "redCards": 0
+        },
+        "402": {
+          "shots": 16,
+          "shotsOnTarget": 3,
+          "possession": 42.9,
+          "passes": 331,
+          "passAccuracy": 0.7,
+          "fouls": 8,
+          "corners": 3,
+          "offsides": 0,
+          "yellowCards": 0,
+          "redCards": 1
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 402,
+          "player": "Dango Ouattara",
+          "minute": 4,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 67,
+          "player": "Harvey Barnes",
+          "minute": 34,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 67,
+          "player": "Joelinton",
+          "minute": 47,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 67,
+          "player": "Harvey Barnes",
+          "minute": 51,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 67,
+          "player": "Matias Fernandez-Pardo",
+          "minute": 57,
           "extraMinute": null,
           "ownGoal": false,
           "penalty": false
