@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T20:31:51.588Z",
+  "fetchedAt": "2026-12-19T23:32:56.250Z",
   "odds": {
     "560693": {
       "eventTicker": "KXEPLGAME-26DEC20BRIIPS",
@@ -63,17 +63,17 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec20arsmun",
       "home": {
         "label": "Arsenal",
-        "probability": 70,
+        "probability": 71,
         "ticker": "KXEPLGAME-26DEC20ARSMUN-ARS"
       },
       "away": {
         "label": "Man United",
-        "probability": 14,
+        "probability": 13,
         "ticker": "KXEPLGAME-26DEC20ARSMUN-MUN"
       },
       "draw": {
         "label": "Draw",
-        "probability": 17,
+        "probability": 18,
         "ticker": "KXEPLGAME-26DEC20ARSMUN-TIE"
       }
     },
@@ -87,7 +87,7 @@
       },
       "away": {
         "label": "Aston Villa",
-        "probability": 29,
+        "probability": 28,
         "ticker": "KXEPLGAME-26DEC21CFCAVL-AVL"
       },
       "draw": {
@@ -106,12 +106,12 @@
       },
       "away": {
         "label": "Leeds United",
-        "probability": 32,
+        "probability": 31,
         "ticker": "KXEPLGAME-26DEC26AVLLEE-LEE"
       },
       "draw": {
         "label": "Draw",
-        "probability": 28,
+        "probability": 27,
         "ticker": "KXEPLGAME-26DEC26AVLLEE-TIE"
       }
     },
@@ -130,7 +130,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 26,
+        "probability": 25,
         "ticker": "KXEPLGAME-26DEC27MUNNFO-TIE"
       }
     },
@@ -144,12 +144,12 @@
       },
       "away": {
         "label": "Arsenal",
-        "probability": 66,
+        "probability": 69,
         "ticker": "KXEPLGAME-26DEC27CRYARS-ARS"
       },
       "draw": {
         "label": "Draw",
-        "probability": 20,
+        "probability": 18,
         "ticker": "KXEPLGAME-26DEC27CRYARS-TIE"
       }
     },
@@ -168,7 +168,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 28,
+        "probability": 26,
         "ticker": "KXEPLGAME-26DEC26EVESUN-TIE"
       }
     },
@@ -182,12 +182,12 @@
       },
       "away": {
         "label": "Chelsea",
-        "probability": 58,
+        "probability": 56,
         "ticker": "KXEPLGAME-26DEC27COVCFC-CFC"
       },
       "draw": {
         "label": "Draw",
-        "probability": 22,
+        "probability": 21,
         "ticker": "KXEPLGAME-26DEC27COVCFC-TIE"
       }
     },
@@ -206,7 +206,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 24,
+        "probability": 22,
         "ticker": "KXEPLGAME-26DEC26NEWMCI-TIE"
       }
     },
@@ -225,7 +225,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 27,
+        "probability": 26,
         "ticker": "KXEPLGAME-26DEC26FULBRI-TIE"
       }
     },
@@ -244,7 +244,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 27,
+        "probability": 26,
         "ticker": "KXEPLGAME-26DEC26TOTBOU-TIE"
       }
     },
@@ -263,7 +263,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 22,
+        "probability": 20,
         "ticker": "KXEPLGAME-26DEC26HULLFC-TIE"
       }
     },
@@ -282,7 +282,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 24,
+        "probability": 22,
         "ticker": "KXEPLGAME-26DEC26IPSBRE-TIE"
       }
     },
@@ -301,7 +301,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 22,
+        "probability": 21,
         "ticker": "KXEPLGAME-26DEC30FULARS-TIE"
       }
     },
@@ -320,7 +320,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 23,
+        "probability": 22,
         "ticker": "KXEPLGAME-26DEC30COVBRE-TIE"
       }
     },
@@ -339,7 +339,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 25,
+        "probability": 23,
         "ticker": "KXEPLGAME-26DEC30AVLLFC-TIE"
       }
     },
@@ -377,7 +377,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 21,
+        "probability": 25,
         "ticker": "KXEPLGAME-26DEC29HULLEE-TIE"
       }
     },
@@ -396,7 +396,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 24,
+        "probability": 23,
         "ticker": "KXEPLGAME-26DEC30MUNSUN-TIE"
       }
     },
@@ -415,7 +415,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 28,
+        "probability": 20,
         "ticker": "KXEPLGAME-26DEC30IPSCFC-TIE"
       }
     },
@@ -434,7 +434,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 28,
+        "probability": 26,
         "ticker": "KXEPLGAME-26DEC29TOTBRI-TIE"
       }
     },
@@ -472,7 +472,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 25,
+        "probability": 24,
         "ticker": "KXEPLGAME-26DEC30CRYBOU-TIE"
       }
     },
@@ -481,17 +481,17 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-27jan02bouavl",
       "home": {
         "label": "Bournemouth",
-        "probability": 42,
+        "probability": 41,
         "ticker": "KXEPLGAME-27JAN02BOUAVL-BOU"
       },
       "away": {
         "label": "Aston Villa",
-        "probability": 31,
+        "probability": 32,
         "ticker": "KXEPLGAME-27JAN02BOUAVL-AVL"
       },
       "draw": {
         "label": "Draw",
-        "probability": 26,
+        "probability": 27,
         "ticker": "KXEPLGAME-27JAN02BOUAVL-TIE"
       }
     },
@@ -595,7 +595,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-27jan02nfoful",
       "home": {
         "label": "Nottingham",
-        "probability": 46,
+        "probability": 45,
         "ticker": "KXEPLGAME-27JAN02NFOFUL-NFO"
       },
       "away": {
@@ -624,7 +624,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 25,
+        "probability": 23,
         "ticker": "KXEPLGAME-27JAN02BRIMUN-TIE"
       }
     }
