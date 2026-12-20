@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T17:57:27.242Z",
+  "fetchedAt": "2026-12-20T20:57:48.624Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -7116,6 +7116,79 @@
           "teamId": 71,
           "player": "Kevin Danso",
           "minute": 90,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560699": {
+      "utcDate": "2026-12-20T16:30:00Z",
+      "homeTeamId": 57,
+      "awayTeamId": 66,
+      "stats": {
+        "57": {
+          "shots": 11,
+          "shotsOnTarget": 6,
+          "possession": 49.1,
+          "passes": 481,
+          "passAccuracy": 0.8,
+          "fouls": 11,
+          "corners": 4,
+          "offsides": 1,
+          "yellowCards": 2,
+          "redCards": 0
+        },
+        "66": {
+          "shots": 16,
+          "shotsOnTarget": 6,
+          "possession": 50.9,
+          "passes": 503,
+          "passAccuracy": 0.8,
+          "fouls": 12,
+          "corners": 6,
+          "offsides": 2,
+          "yellowCards": 4,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 57,
+          "player": "Christos Tzolis",
+          "minute": 7,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 57,
+          "player": "Piero Hincapié",
+          "minute": 32,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 66,
+          "player": "Bruno Fernandes",
+          "minute": 45,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "teamId": 57,
+          "player": "Kai Havertz",
+          "minute": 49,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 66,
+          "player": "Bruno Fernandes",
+          "minute": 52,
           "extraMinute": null,
           "ownGoal": false,
           "penalty": false
