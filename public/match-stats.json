@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T20:34:22.690Z",
+  "fetchedAt": "2026-12-20T17:57:27.242Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -6862,6 +6862,128 @@
         }
       ]
     },
+    "560693": {
+      "utcDate": "2026-12-20T14:00:00Z",
+      "homeTeamId": 397,
+      "awayTeamId": 349,
+      "stats": {
+        "349": {
+          "shots": 6,
+          "shotsOnTarget": 4,
+          "possession": 33.8,
+          "passes": 326,
+          "passAccuracy": 0.7,
+          "fouls": 6,
+          "corners": 1,
+          "offsides": 0,
+          "yellowCards": 2,
+          "redCards": 0
+        },
+        "397": {
+          "shots": 26,
+          "shotsOnTarget": 9,
+          "possession": 66.2,
+          "passes": 612,
+          "passAccuracy": 0.8,
+          "fouls": 4,
+          "corners": 12,
+          "offsides": 3,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 397,
+          "player": "Diego Gómez",
+          "minute": 36,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 397,
+          "player": "Diego Gómez",
+          "minute": 59,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 397,
+          "player": "Pascal Gross",
+          "minute": 68,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 397,
+          "player": "Yankuba Minteh",
+          "minute": 82,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560694": {
+      "utcDate": "2026-12-20T14:00:00Z",
+      "homeTeamId": 351,
+      "awayTeamId": 62,
+      "stats": {
+        "62": {
+          "shots": 8,
+          "shotsOnTarget": 3,
+          "possession": 53,
+          "passes": 465,
+          "passAccuracy": 0.8,
+          "fouls": 12,
+          "corners": 3,
+          "offsides": 1,
+          "yellowCards": 3,
+          "redCards": 0
+        },
+        "351": {
+          "shots": 18,
+          "shotsOnTarget": 5,
+          "possession": 47,
+          "passes": 412,
+          "passAccuracy": 0.8,
+          "fouls": 15,
+          "corners": 4,
+          "offsides": 1,
+          "yellowCards": 2,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 351,
+          "player": "Dan Ndoye",
+          "minute": 42,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 351,
+          "player": "Liam Delap",
+          "minute": 60,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 62,
+          "player": "Harrison Armstrong",
+          "minute": 75,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
     "560695": {
       "utcDate": "2026-12-19T12:30:00Z",
       "homeTeamId": 402,
@@ -6929,6 +7051,71 @@
           "teamId": 67,
           "player": "Matias Fernandez-Pardo",
           "minute": 57,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560697": {
+      "utcDate": "2026-12-20T14:00:00Z",
+      "homeTeamId": 71,
+      "awayTeamId": 354,
+      "stats": {
+        "71": {
+          "shots": 16,
+          "shotsOnTarget": 5,
+          "possession": 52.9,
+          "passes": 407,
+          "passAccuracy": 0.8,
+          "fouls": 14,
+          "corners": 7,
+          "offsides": 3,
+          "yellowCards": 2,
+          "redCards": 0
+        },
+        "354": {
+          "shots": 7,
+          "shotsOnTarget": 4,
+          "possession": 47.1,
+          "passes": 375,
+          "passAccuracy": 0.8,
+          "fouls": 14,
+          "corners": 2,
+          "offsides": 3,
+          "yellowCards": 2,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 354,
+          "player": "Darío Osorio",
+          "minute": 18,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 354,
+          "player": "Darío Osorio",
+          "minute": 45,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 71,
+          "player": "Nordi Mukiele",
+          "minute": 54,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 71,
+          "player": "Kevin Danso",
+          "minute": 90,
           "extraMinute": null,
           "ownGoal": false,
           "penalty": false
