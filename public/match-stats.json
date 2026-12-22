@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T20:57:48.624Z",
+  "fetchedAt": "2026-12-22T02:46:51.784Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -7246,6 +7246,55 @@
           "teamId": 64,
           "player": "Cody Gakpo",
           "minute": 83,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560701": {
+      "utcDate": "2026-12-21T20:00:00Z",
+      "homeTeamId": 61,
+      "awayTeamId": 58,
+      "stats": {
+        "58": {
+          "shots": 8,
+          "shotsOnTarget": 3,
+          "possession": 31.9,
+          "passes": 274,
+          "passAccuracy": 0.7,
+          "fouls": 24,
+          "corners": 0,
+          "offsides": 0,
+          "yellowCards": 3,
+          "redCards": 1
+        },
+        "61": {
+          "shots": 19,
+          "shotsOnTarget": 5,
+          "possession": 68.1,
+          "passes": 555,
+          "passAccuracy": 0.9,
+          "fouls": 12,
+          "corners": 8,
+          "offsides": 5,
+          "yellowCards": 2,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 58,
+          "player": "Alysson",
+          "minute": 9,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 58,
+          "player": "Alysson",
+          "minute": 37,
           "extraMinute": null,
           "ownGoal": false,
           "penalty": false
