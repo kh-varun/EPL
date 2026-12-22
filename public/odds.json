@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-22T04:15:10.015Z",
+  "fetchedAt": "2026-12-22T11:43:28.234Z",
   "odds": {
     "560702": {
       "eventTicker": "KXEPLGAME-26DEC26AVLLEE",
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec26avllee",
       "home": {
         "label": "Aston Villa",
-        "probability": 43,
+        "probability": 45,
         "ticker": "KXEPLGAME-26DEC26AVLLEE-AVL"
       },
       "away": {
         "label": "Leeds United",
-        "probability": 30,
+        "probability": 29,
         "ticker": "KXEPLGAME-26DEC26AVLLEE-LEE"
       },
       "draw": {
@@ -25,7 +25,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec27munnfo",
       "home": {
         "label": "Man United",
-        "probability": 46,
+        "probability": 47,
         "ticker": "KXEPLGAME-26DEC27MUNNFO-MUN"
       },
       "away": {
@@ -54,7 +54,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 19,
+        "probability": 20,
         "ticker": "KXEPLGAME-26DEC27CRYARS-TIE"
       }
     },
@@ -73,7 +73,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 29,
+        "probability": 28,
         "ticker": "KXEPLGAME-26DEC26EVESUN-TIE"
       }
     },
@@ -87,7 +87,7 @@
       },
       "away": {
         "label": "Chelsea",
-        "probability": 61,
+        "probability": 59,
         "ticker": "KXEPLGAME-26DEC27COVCFC-CFC"
       },
       "draw": {
@@ -106,7 +106,7 @@
       },
       "away": {
         "label": "Man City",
-        "probability": 53,
+        "probability": 54,
         "ticker": "KXEPLGAME-26DEC26NEWMCI-MCI"
       },
       "draw": {
@@ -139,12 +139,12 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec26totbou",
       "home": {
         "label": "Tottenham",
-        "probability": 45,
+        "probability": 44,
         "ticker": "KXEPLGAME-26DEC26TOTBOU-TOT"
       },
       "away": {
         "label": "Bournemouth",
-        "probability": 30,
+        "probability": 29,
         "ticker": "KXEPLGAME-26DEC26TOTBOU-BOU"
       },
       "draw": {
@@ -182,7 +182,7 @@
       },
       "away": {
         "label": "Brentford",
-        "probability": 58,
+        "probability": 59,
         "ticker": "KXEPLGAME-26DEC26IPSBRE-BRE"
       },
       "draw": {
@@ -201,7 +201,7 @@
       },
       "away": {
         "label": "Arsenal",
-        "probability": 60,
+        "probability": 61,
         "ticker": "KXEPLGAME-26DEC30FULARS-ARS"
       },
       "draw": {
@@ -220,7 +220,7 @@
       },
       "away": {
         "label": "Brentford",
-        "probability": 54,
+        "probability": 53,
         "ticker": "KXEPLGAME-26DEC30COVBRE-BRE"
       },
       "draw": {
@@ -239,7 +239,7 @@
       },
       "away": {
         "label": "Liverpool",
-        "probability": 40,
+        "probability": 41,
         "ticker": "KXEPLGAME-26DEC30AVLLFC-LFC"
       },
       "draw": {
@@ -263,7 +263,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 27,
+        "probability": 26,
         "ticker": "KXEPLGAME-26DEC30NEWNFO-TIE"
       }
     },
@@ -334,7 +334,7 @@
       },
       "away": {
         "label": "Brighton Hove",
-        "probability": 36,
+        "probability": 37,
         "ticker": "KXEPLGAME-26DEC29TOTBRI-BRI"
       },
       "draw": {
@@ -396,7 +396,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 26,
+        "probability": 27,
         "ticker": "KXEPLGAME-27JAN02BOUAVL-TIE"
       }
     },
@@ -472,7 +472,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 27,
+        "probability": 28,
         "ticker": "KXEPLGAME-27JAN02SUNHUL-TIE"
       }
     },
@@ -543,7 +543,7 @@
       },
       "away": {
         "label": "Man United",
-        "probability": 22,
+        "probability": 24,
         "ticker": "KXEPLGAME-27JAN02BRIMUN-MUN"
       },
       "draw": {
@@ -576,7 +576,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-27jan05arsbre",
       "home": {
         "label": "Arsenal",
-        "probability": 64,
+        "probability": 68,
         "ticker": "KXEPLGAME-27JAN05ARSBRE-ARS"
       },
       "away": {
