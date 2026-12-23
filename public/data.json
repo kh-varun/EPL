@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T02:46:51.289Z",
+  "fetchedAt": "2026-12-23T19:32:43.579Z",
   "standings": [
     {
       "position": 1,
@@ -4409,7 +4409,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Universo"
     },
     {
       "id": 560705,
@@ -4435,7 +4435,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560708,
@@ -4461,7 +4461,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560709,
@@ -4487,7 +4487,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560711,
@@ -4513,7 +4513,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560710,
@@ -4539,7 +4539,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "NBC"
     },
     {
       "id": 560707,
@@ -4565,7 +4565,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "NBC"
     },
     {
       "id": 560706,
@@ -4591,7 +4591,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560703,
@@ -4617,7 +4617,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560704,
@@ -4643,7 +4643,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "NBC"
     },
     {
       "id": 560716,
@@ -4669,7 +4669,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560719,
@@ -4695,7 +4695,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560720,
@@ -4721,7 +4721,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560712,
@@ -4773,7 +4773,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560715,
@@ -4851,7 +4851,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560714,
@@ -6206,23 +6206,49 @@
       "broadcast": null
     },
     {
-      "id": 560772,
-      "utcDate": "2027-02-06T15:00:00Z",
+      "id": 560779,
+      "utcDate": "2027-02-05T20:00:00Z",
       "status": "TIMED",
       "matchday": 24,
       "homeTeam": {
-        "id": 57,
-        "name": "Arsenal FC",
-        "shortName": "Arsenal",
-        "tla": "ARS",
-        "crest": "https://crests.football-data.org/57.png"
+        "id": 341,
+        "name": "Leeds United FC",
+        "shortName": "Leeds United",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png"
       },
       "awayTeam": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "shortName": "Liverpool",
-        "tla": "LIV",
-        "crest": "https://crests.football-data.org/64.png"
+        "id": 1044,
+        "name": "AFC Bournemouth",
+        "shortName": "Bournemouth",
+        "tla": "BOU",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560776,
+      "utcDate": "2027-02-06T12:30:00Z",
+      "status": "TIMED",
+      "matchday": 24,
+      "homeTeam": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "shortName": "Ipswich Town",
+        "tla": "IPS",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "awayTeam": {
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "shortName": "Tottenham",
+        "tla": "TOT",
+        "crest": "https://crests.football-data.org/73.png"
       },
       "score": {
         "home": null,
@@ -6310,136 +6336,6 @@
       "broadcast": null
     },
     {
-      "id": 560776,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 24,
-      "homeTeam": {
-        "id": 349,
-        "name": "Ipswich Town FC",
-        "shortName": "Ipswich Town",
-        "tla": "IPS",
-        "crest": "https://crests.football-data.org/349.png"
-      },
-      "awayTeam": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "shortName": "Tottenham",
-        "tla": "TOT",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
-      "id": 560777,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 24,
-      "homeTeam": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "Everton",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "awayTeam": {
-        "id": 67,
-        "name": "Newcastle United FC",
-        "shortName": "Newcastle",
-        "tla": "NEW",
-        "crest": "https://crests.football-data.org/67.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
-      "id": 560778,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 24,
-      "homeTeam": {
-        "id": 63,
-        "name": "Fulham FC",
-        "shortName": "Fulham",
-        "tla": "FUL",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "awayTeam": {
-        "id": 65,
-        "name": "Manchester City FC",
-        "shortName": "Man City",
-        "tla": "MCI",
-        "crest": "https://crests.football-data.org/65.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
-      "id": 560779,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 24,
-      "homeTeam": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "shortName": "Leeds United",
-        "tla": "LEE",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "awayTeam": {
-        "id": 1044,
-        "name": "AFC Bournemouth",
-        "shortName": "Bournemouth",
-        "tla": "BOU",
-        "crest": "https://crests.football-data.org/bournemouth.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
-      "id": 560780,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 24,
-      "homeTeam": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "shortName": "Man United",
-        "tla": "MUN",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "awayTeam": {
-        "id": 61,
-        "name": "Chelsea FC",
-        "shortName": "Chelsea",
-        "tla": "CHE",
-        "crest": "https://crests.football-data.org/61.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
       "id": 560781,
       "utcDate": "2027-02-06T15:00:00Z",
       "status": "TIMED",
@@ -6466,23 +6362,23 @@
       "broadcast": null
     },
     {
-      "id": 560782,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "id": 560780,
+      "utcDate": "2027-02-06T17:30:00Z",
       "status": "TIMED",
-      "matchday": 25,
+      "matchday": 24,
       "homeTeam": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "Everton",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png"
+        "id": 66,
+        "name": "Manchester United FC",
+        "shortName": "Man United",
+        "tla": "MUN",
+        "crest": "https://crests.football-data.org/66.png"
       },
       "awayTeam": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "shortName": "Leeds United",
-        "tla": "LEE",
-        "crest": "https://crests.football-data.org/341.png"
+        "id": 61,
+        "name": "Chelsea FC",
+        "shortName": "Chelsea",
+        "tla": "CHE",
+        "crest": "https://crests.football-data.org/61.png"
       },
       "score": {
         "home": null,
@@ -6492,16 +6388,68 @@
       "broadcast": null
     },
     {
-      "id": 560783,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "id": 560777,
+      "utcDate": "2027-02-07T14:00:00Z",
       "status": "TIMED",
-      "matchday": 25,
+      "matchday": 24,
       "homeTeam": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "shortName": "Coventry City",
-        "tla": "COV",
-        "crest": "https://crests.football-data.org/1076.png"
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "awayTeam": {
+        "id": 67,
+        "name": "Newcastle United FC",
+        "shortName": "Newcastle",
+        "tla": "NEW",
+        "crest": "https://crests.football-data.org/67.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560778,
+      "utcDate": "2027-02-07T14:00:00Z",
+      "status": "TIMED",
+      "matchday": 24,
+      "homeTeam": {
+        "id": 63,
+        "name": "Fulham FC",
+        "shortName": "Fulham",
+        "tla": "FUL",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "awayTeam": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "shortName": "Man City",
+        "tla": "MCI",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560772,
+      "utcDate": "2027-02-07T16:30:00Z",
+      "status": "TIMED",
+      "matchday": 24,
+      "homeTeam": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
       },
       "awayTeam": {
         "id": 64,
@@ -6519,7 +6467,7 @@
     },
     {
       "id": 560784,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "matchday": 25,
       "homeTeam": {
@@ -6545,7 +6493,7 @@
     },
     {
       "id": 560785,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "matchday": 25,
       "homeTeam": {
@@ -6571,7 +6519,7 @@
     },
     {
       "id": 560786,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "matchday": 25,
       "homeTeam": {
@@ -6596,8 +6544,86 @@
       "broadcast": null
     },
     {
+      "id": 560790,
+      "utcDate": "2027-02-09T20:15:00Z",
+      "status": "TIMED",
+      "matchday": 25,
+      "homeTeam": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "shortName": "Man United",
+        "tla": "MUN",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "awayTeam": {
+        "id": 397,
+        "name": "Brighton & Hove Albion FC",
+        "shortName": "Brighton Hove",
+        "tla": "BHA",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560782,
+      "utcDate": "2027-02-10T19:30:00Z",
+      "status": "TIMED",
+      "matchday": 25,
+      "homeTeam": {
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "awayTeam": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "shortName": "Leeds United",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560783,
+      "utcDate": "2027-02-10T19:30:00Z",
+      "status": "TIMED",
+      "matchday": 25,
+      "homeTeam": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "shortName": "Coventry City",
+        "tla": "COV",
+        "crest": "https://crests.football-data.org/1076.png"
+      },
+      "awayTeam": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
       "id": 560787,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-10T19:30:00Z",
       "status": "TIMED",
       "matchday": 25,
       "homeTeam": {
@@ -6623,7 +6649,7 @@
     },
     {
       "id": 560788,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-10T19:30:00Z",
       "status": "TIMED",
       "matchday": 25,
       "homeTeam": {
@@ -6649,7 +6675,7 @@
     },
     {
       "id": 560789,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-10T20:15:00Z",
       "status": "TIMED",
       "matchday": 25,
       "homeTeam": {
@@ -6674,34 +6700,8 @@
       "broadcast": null
     },
     {
-      "id": 560790,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 25,
-      "homeTeam": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "shortName": "Man United",
-        "tla": "MUN",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "awayTeam": {
-        "id": 397,
-        "name": "Brighton & Hove Albion FC",
-        "shortName": "Brighton Hove",
-        "tla": "BHA",
-        "crest": "https://crests.football-data.org/397.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
       "id": 560791,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-11T20:00:00Z",
       "status": "TIMED",
       "matchday": 25,
       "homeTeam": {
@@ -6726,23 +6726,23 @@
       "broadcast": null
     },
     {
-      "id": 560792,
-      "utcDate": "2027-02-20T15:00:00Z",
+      "id": 560797,
+      "utcDate": "2027-02-20T12:30:00Z",
       "status": "TIMED",
       "matchday": 26,
       "homeTeam": {
-        "id": 65,
-        "name": "Manchester City FC",
-        "shortName": "Man City",
-        "tla": "MCI",
-        "crest": "https://crests.football-data.org/65.png"
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
       },
       "awayTeam": {
-        "id": 67,
-        "name": "Newcastle United FC",
-        "shortName": "Newcastle",
-        "tla": "NEW",
-        "crest": "https://crests.football-data.org/67.png"
+        "id": 63,
+        "name": "Fulham FC",
+        "shortName": "Fulham",
+        "tla": "FUL",
+        "crest": "https://crests.football-data.org/63.png"
       },
       "score": {
         "home": null,
@@ -6830,110 +6830,6 @@
       "broadcast": null
     },
     {
-      "id": 560796,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 26,
-      "homeTeam": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "shortName": "Liverpool",
-        "tla": "LIV",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "awayTeam": {
-        "id": 322,
-        "name": "Hull City AFC",
-        "shortName": "Hull City",
-        "tla": "HUL",
-        "crest": "https://crests.football-data.org/322.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
-      "id": 560797,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 26,
-      "homeTeam": {
-        "id": 57,
-        "name": "Arsenal FC",
-        "shortName": "Arsenal",
-        "tla": "ARS",
-        "crest": "https://crests.football-data.org/57.png"
-      },
-      "awayTeam": {
-        "id": 63,
-        "name": "Fulham FC",
-        "shortName": "Fulham",
-        "tla": "FUL",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
-      "id": 560798,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 26,
-      "homeTeam": {
-        "id": 351,
-        "name": "Nottingham Forest FC",
-        "shortName": "Nottingham",
-        "tla": "NOT",
-        "crest": "https://crests.football-data.org/351.png"
-      },
-      "awayTeam": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "shortName": "Man United",
-        "tla": "MUN",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
-      "id": 560799,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 26,
-      "homeTeam": {
-        "id": 397,
-        "name": "Brighton & Hove Albion FC",
-        "shortName": "Brighton Hove",
-        "tla": "BHA",
-        "crest": "https://crests.football-data.org/397.png"
-      },
-      "awayTeam": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "shortName": "Tottenham",
-        "tla": "TOT",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
       "id": 560800,
       "utcDate": "2027-02-20T15:00:00Z",
       "status": "TIMED",
@@ -6986,6 +6882,162 @@
       "broadcast": null
     },
     {
+      "id": 560792,
+      "utcDate": "2027-02-20T17:30:00Z",
+      "status": "TIMED",
+      "matchday": 26,
+      "homeTeam": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "shortName": "Man City",
+        "tla": "MCI",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "awayTeam": {
+        "id": 67,
+        "name": "Newcastle United FC",
+        "shortName": "Newcastle",
+        "tla": "NEW",
+        "crest": "https://crests.football-data.org/67.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560796,
+      "utcDate": "2027-02-21T14:00:00Z",
+      "status": "TIMED",
+      "matchday": 26,
+      "homeTeam": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "awayTeam": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "shortName": "Hull City",
+        "tla": "HUL",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560798,
+      "utcDate": "2027-02-21T16:30:00Z",
+      "status": "TIMED",
+      "matchday": 26,
+      "homeTeam": {
+        "id": 351,
+        "name": "Nottingham Forest FC",
+        "shortName": "Nottingham",
+        "tla": "NOT",
+        "crest": "https://crests.football-data.org/351.png"
+      },
+      "awayTeam": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "shortName": "Man United",
+        "tla": "MUN",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560799,
+      "utcDate": "2027-02-22T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 26,
+      "homeTeam": {
+        "id": 397,
+        "name": "Brighton & Hove Albion FC",
+        "shortName": "Brighton Hove",
+        "tla": "BHA",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "awayTeam": {
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "shortName": "Tottenham",
+        "tla": "TOT",
+        "crest": "https://crests.football-data.org/73.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560807,
+      "utcDate": "2027-02-26T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 27,
+      "homeTeam": {
+        "id": 63,
+        "name": "Fulham FC",
+        "shortName": "Fulham",
+        "tla": "FUL",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "awayTeam": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "shortName": "Leeds United",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560811,
+      "utcDate": "2027-02-27T12:30:00Z",
+      "status": "TIMED",
+      "matchday": 27,
+      "homeTeam": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "shortName": "Hull City",
+        "tla": "HUL",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "awayTeam": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "shortName": "Man City",
+        "tla": "MCI",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
       "id": 560802,
       "utcDate": "2027-02-27T15:00:00Z",
       "status": "TIMED",
@@ -7003,32 +7055,6 @@
         "shortName": "Sunderland",
         "tla": "SUN",
         "crest": "https://crests.football-data.org/71.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
-      "id": 560803,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 27,
-      "homeTeam": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "shortName": "Man United",
-        "tla": "MUN",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "awayTeam": {
-        "id": 57,
-        "name": "Arsenal FC",
-        "shortName": "Arsenal",
-        "tla": "ARS",
-        "crest": "https://crests.football-data.org/57.png"
       },
       "score": {
         "home": null,
@@ -7116,84 +7142,6 @@
       "broadcast": null
     },
     {
-      "id": 560807,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 27,
-      "homeTeam": {
-        "id": 63,
-        "name": "Fulham FC",
-        "shortName": "Fulham",
-        "tla": "FUL",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "awayTeam": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "shortName": "Leeds United",
-        "tla": "LEE",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
-      "id": 560808,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 27,
-      "homeTeam": {
-        "id": 58,
-        "name": "Aston Villa FC",
-        "shortName": "Aston Villa",
-        "tla": "AVL",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "awayTeam": {
-        "id": 61,
-        "name": "Chelsea FC",
-        "shortName": "Chelsea",
-        "tla": "CHE",
-        "crest": "https://crests.football-data.org/61.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
-      "id": 560809,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 27,
-      "homeTeam": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "shortName": "Tottenham",
-        "tla": "TOT",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "awayTeam": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "shortName": "Liverpool",
-        "tla": "LIV",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": null
-    },
-    {
       "id": 560810,
       "utcDate": "2027-02-27T15:00:00Z",
       "status": "TIMED",
@@ -7220,23 +7168,75 @@
       "broadcast": null
     },
     {
-      "id": 560811,
-      "utcDate": "2027-02-27T15:00:00Z",
+      "id": 560809,
+      "utcDate": "2027-02-27T17:30:00Z",
       "status": "TIMED",
       "matchday": 27,
       "homeTeam": {
-        "id": 322,
-        "name": "Hull City AFC",
-        "shortName": "Hull City",
-        "tla": "HUL",
-        "crest": "https://crests.football-data.org/322.png"
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "shortName": "Tottenham",
+        "tla": "TOT",
+        "crest": "https://crests.football-data.org/73.png"
       },
       "awayTeam": {
-        "id": 65,
-        "name": "Manchester City FC",
-        "shortName": "Man City",
-        "tla": "MCI",
-        "crest": "https://crests.football-data.org/65.png"
+        "id": 64,
+        "name": "Liverpool FC",
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560808,
+      "utcDate": "2027-02-28T14:00:00Z",
+      "status": "TIMED",
+      "matchday": 27,
+      "homeTeam": {
+        "id": 58,
+        "name": "Aston Villa FC",
+        "shortName": "Aston Villa",
+        "tla": "AVL",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "awayTeam": {
+        "id": 61,
+        "name": "Chelsea FC",
+        "shortName": "Chelsea",
+        "tla": "CHE",
+        "crest": "https://crests.football-data.org/61.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "winner": null
+      },
+      "broadcast": null
+    },
+    {
+      "id": 560803,
+      "utcDate": "2027-02-28T16:30:00Z",
+      "status": "TIMED",
+      "matchday": 27,
+      "homeTeam": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "shortName": "Man United",
+        "tla": "MUN",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "awayTeam": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
       },
       "score": {
         "home": null,
@@ -10108,145 +10108,138 @@
   ],
   "headlines": [
     {
-      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 20:49:20 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png",
+      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 19:20:34 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "Vrancken demands 'top level' as Hearts enter defining four days",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 19:54:15 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5448/live/036cbe10-f989-11f1-8ec8-a5714a53bc30.jpg",
+      "title": "Who is in Ballon d'Or contention at halfway point?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 17:45:27 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 19:05:54 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg",
-      "source": "BBC Sport",
-      "teams": [
-        65
-      ]
-    },
-    {
-      "title": "Watford owner Pozzo in talks to sell Championship club",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 17:59:05 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png",
+      "title": "Oxford given January transfer fee restriction",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:07:33 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ae0/live/77478de0-fee5-11f1-9f6b-0f12987c0a22.jpg",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 17:57:44 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg",
+      "title": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:00:36 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9868/live/f5794f50-fee5-11f1-9f6b-0f12987c0a22.jpg",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
-      "link": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 17:52:08 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f354/live/0ddac640-f974-11f1-b462-6bbda1ac84cb.jpg",
-      "source": "BBC Sport",
-      "teams": []
-    },
-    {
-      "title": "Arsenal agree deal to appoint Cushing as manager",
-      "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 17:22:44 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 15:59:43 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg",
       "source": "BBC Sport",
       "teams": [
         57
       ]
     },
     {
-      "title": "Does being bottom of Premiership at Christmas mean you're doomed?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:40:52 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3e8/live/6f1c7ca0-f96f-11f1-b71d-2b58b566d9bd.png",
+      "title": "Palmer's mansion burgled as Chelsea played Villa",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 15:58:56 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a11d/live/d62229c0-fea8-11f1-9254-ef00a0bb8b1e.jpg",
+      "source": "BBC Sport",
+      "teams": [
+        61
+      ]
+    },
+    {
+      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 15:53:52 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04a7/live/e2ffbca0-fee6-11f1-9f6b-0f12987c0a22.jpg",
+      "source": "BBC Sport",
+      "teams": [
+        71
+      ]
+    },
+    {
+      "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 15:34:40 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d0a/live/191aa7b0-fee1-11f1-9964-5fae67907ab3.jpg",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "Fifa to revamp Peace Prize after Trump controversy",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:06:39 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg",
+      "title": "Promes drug smuggling sentence extended",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 15:32:59 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c234/live/3971e8b0-fedd-11f1-9964-5fae67907ab3.jpg",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:05:17 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg",
+      "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 15:07:09 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "Dundee won't rush finding Pressley's successor - Longwell",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 15:54:07 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/04c20d50-f967-11f1-aa4a-73337801dd7a.jpg",
+      "title": "Celtic to 'robustly' defend O'Neill over SFA charge",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 15:07:09 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "Arsenal won title despite most injuries in Europe",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 15:00:09 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
+      "title": "Northampton sign son of former Arsenal midfielder Edu",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 15:02:17 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41db/live/716fdce0-fedd-11f1-9964-5fae67907ab3.jpg",
       "source": "BBC Sport",
       "teams": [
         57
       ]
     },
     {
-      "title": "When is the EFL Cup semi-final draw?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 14:02:39 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71fa/live/dc712160-a09c-11f1-8a1f-314a01485cf4.jpg",
+      "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 13:37:35 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg",
       "source": "BBC Sport",
       "teams": []
     },
     {
-      "title": "Man City will still qualify for Europe if they win EFL Cup",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 13:25:47 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc19/live/c8b98c30-f94c-11f1-91f0-89536d3253f4.jpg",
+      "title": "Maresca happy with Donnarumma despite mistakes",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 13:06:21 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ef3/live/259fc8b0-fecf-11f1-839e-310ed0f73c2d.jpg",
       "source": "BBC Sport",
-      "teams": [
-        65
-      ]
+      "teams": []
     },
     {
-      "title": "Sorrow & joy - why Notts' new badge ideas are causing a stir",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckregy41np91o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 13:23:56 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4250/live/cad662a0-f955-11f1-b36e-f5b06db2f034.png",
+      "title": "Bolton defender Taylor charged with rape",
+      "link": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 12:40:52 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4838/live/0f736400-fecc-11f1-b462-6bbda1ac84cb.jpg",
       "source": "BBC Sport",
       "teams": []
     }
   ],
   "teams": {
     "57": {
-      "coach": "Mikel Arteta",
+      "coach": null,
       "squad": [
-        {
-          "id": 302255,
-          "name": "Maalik Hashi",
-          "position": null,
-          "dateOfBirth": "2008-09-03",
-          "nationality": "England"
-        },
         {
           "id": 3189,
           "name": "Kepa Arrizabalaga",
@@ -10418,7 +10411,7 @@
       ]
     },
     "58": {
-      "coach": "Unai Emery",
+      "coach": null,
       "squad": [
         {
           "id": 7675,
@@ -10619,7 +10612,7 @@
       ]
     },
     "61": {
-      "coach": "Xabi Alonso",
+      "coach": null,
       "squad": [
         {
           "id": 3141,
@@ -10727,13 +10720,6 @@
           "nationality": "England"
         },
         {
-          "id": 82140,
-          "name": "Morgan Rogers",
-          "position": "Midfield",
-          "dateOfBirth": "2002-07-26",
-          "nationality": "England"
-        },
-        {
           "id": 121103,
           "name": "Moisés Caicedo",
           "position": "Midfield",
@@ -10783,6 +10769,13 @@
           "nationality": "England"
         },
         {
+          "id": 82140,
+          "name": "Morgan Rogers",
+          "position": "Offence",
+          "dateOfBirth": "2002-07-26",
+          "nationality": "England"
+        },
+        {
           "id": 103125,
           "name": "João Pedro",
           "position": "Offence",
@@ -10820,7 +10813,7 @@
       ]
     },
     "62": {
-      "coach": "David Moyes",
+      "coach": null,
       "squad": [
         {
           "id": 3309,
@@ -10979,22 +10972,8 @@
       ]
     },
     "63": {
-      "coach": "Arbeloa",
+      "coach": null,
       "squad": [
-        {
-          "id": 304751,
-          "name": "Dan Casey",
-          "position": null,
-          "dateOfBirth": "2006-11-18",
-          "nationality": "England"
-        },
-        {
-          "id": 304210,
-          "name": "Dino Kaiser",
-          "position": null,
-          "dateOfBirth": "2007-02-09",
-          "nationality": "England"
-        },
         {
           "id": 3174,
           "name": "Bernd Leno",
@@ -11180,15 +11159,8 @@
       ]
     },
     "64": {
-      "coach": "Andoni Iraola",
+      "coach": null,
       "squad": [
-        {
-          "id": 302268,
-          "name": "Joshua Sonni-Lambie",
-          "position": null,
-          "dateOfBirth": "2007-11-16",
-          "nationality": "England"
-        },
         {
           "id": 1795,
           "name": "Alisson Becker",
@@ -11272,6 +11244,13 @@
           "position": "Defence",
           "dateOfBirth": "2003-07-09",
           "nationality": "Northern Ireland"
+        },
+        {
+          "id": 187370,
+          "name": "Luke Chambers",
+          "position": "Defence",
+          "dateOfBirth": "2004-06-24",
+          "nationality": "England"
         },
         {
           "id": 192563,
@@ -11379,6 +11358,13 @@
           "nationality": "Wales"
         },
         {
+          "id": 247657,
+          "name": "Jayden Danns",
+          "position": "Offence",
+          "dateOfBirth": "2006-01-16",
+          "nationality": "England"
+        },
+        {
           "id": 273423,
           "name": "Víctor Muñoz",
           "position": "Offence",
@@ -11395,7 +11381,7 @@
       ]
     },
     "65": {
-      "coach": "Enzo Maresca",
+      "coach": null,
       "squad": [
         {
           "id": 6,
@@ -11482,6 +11468,13 @@
           "nationality": "Brazil"
         },
         {
+          "id": 270613,
+          "name": "Kaden Braithwaite",
+          "position": "Defence",
+          "dateOfBirth": "2008-03-25",
+          "nationality": "England"
+        },
+        {
           "id": 65,
           "name": "Mateo Kovačić",
           "position": "Midfield",
@@ -11521,6 +11514,13 @@
           "name": "Ayyoub Bouaddi",
           "position": "Midfield",
           "dateOfBirth": "2007-10-02",
+          "nationality": "France"
+        },
+        {
+          "id": 292499,
+          "name": "Floyd Samba",
+          "position": "Midfield",
+          "dateOfBirth": "2009-01-15",
           "nationality": "France"
         },
         {
@@ -11568,15 +11568,8 @@
       ]
     },
     "66": {
-      "coach": "Michael Carrick",
+      "coach": null,
       "squad": [
-        {
-          "id": 302252,
-          "name": "Daniel Armer",
-          "position": null,
-          "dateOfBirth": "2007-10-22",
-          "nationality": "England"
-        },
         {
           "id": 7913,
           "name": "Karl Darlow",
@@ -11783,15 +11776,8 @@
       ]
     },
     "67": {
-      "coach": "Matthias Jaissle",
+      "coach": null,
       "squad": [
-        {
-          "id": 304753,
-          "name": "Afner Cá",
-          "position": null,
-          "dateOfBirth": "2007-07-08",
-          "nationality": "Guinea-Bissau"
-        },
         {
           "id": 3310,
           "name": "Nick Pope",
@@ -11970,22 +11956,8 @@
       ]
     },
     "71": {
-      "coach": "Regis Le Bris",
+      "coach": null,
       "squad": [
-        {
-          "id": 304718,
-          "name": "Archie Lightfoot",
-          "position": null,
-          "dateOfBirth": "2008-01-01",
-          "nationality": "England"
-        },
-        {
-          "id": 304337,
-          "name": "Joe Cowan",
-          "position": null,
-          "dateOfBirth": "2008-09-12",
-          "nationality": "England"
-        },
         {
           "id": 4292,
           "name": "Simon Moore",
@@ -12167,6 +12139,13 @@
           "position": "Offence",
           "dateOfBirth": "2003-06-19",
           "nationality": "Ecuador"
+        },
+        {
+          "id": 189892,
+          "name": "Timur Tuterov",
+          "position": "Offence",
+          "dateOfBirth": "2005-06-11",
+          "nationality": "Ukraine"
         },
         {
           "id": 192313,
@@ -12393,7 +12372,7 @@
       ]
     },
     "322": {
-      "coach": "Sergej Jakirović",
+      "coach": null,
       "squad": [
         {
           "id": 3308,
@@ -12543,6 +12522,13 @@
           "nationality": "Norway"
         },
         {
+          "id": 213246,
+          "name": "Matt Crooks",
+          "position": "Midfield",
+          "dateOfBirth": "1994-01-20",
+          "nationality": "England"
+        },
+        {
           "id": 230388,
           "name": "Óscar Zambrano",
           "position": "Midfield",
@@ -12622,7 +12608,7 @@
       ]
     },
     "341": {
-      "coach": "Daniel Farke",
+      "coach": null,
       "squad": [
         {
           "id": 5315,
@@ -12795,7 +12781,7 @@
       ]
     },
     "349": {
-      "coach": "Gary O'Neil",
+      "coach": null,
       "squad": [
         {
           "id": 3954,
@@ -12996,15 +12982,8 @@
       ]
     },
     "351": {
-      "coach": "Oliver Glasner",
+      "coach": null,
       "squad": [
-        {
-          "id": 304641,
-          "name": "Grady McDonnell",
-          "position": null,
-          "dateOfBirth": "2008-02-17",
-          "nationality": "Ireland"
-        },
         {
           "id": 1299,
           "name": "John",
@@ -13074,6 +13053,13 @@
           "position": "Defence",
           "dateOfBirth": "2003-03-19",
           "nationality": "Italy"
+        },
+        {
+          "id": 191760,
+          "name": "Ousmane Diomande",
+          "position": "Defence",
+          "dateOfBirth": "2003-12-04",
+          "nationality": "Ivory Coast"
         },
         {
           "id": 192637,
@@ -13169,15 +13155,8 @@
       ]
     },
     "354": {
-      "coach": "Pierre Sage",
+      "coach": null,
       "squad": [
-        {
-          "id": 304343,
-          "name": "Charlie Walker-Smith",
-          "position": null,
-          "dateOfBirth": "2007-09-19",
-          "nationality": "Wales"
-        },
         {
           "id": 5457,
           "name": "Dean Henderson",
@@ -13312,13 +13291,6 @@
           "nationality": "England"
         },
         {
-          "id": 303053,
-          "name": "Nathanael Kalembo",
-          "position": "Midfield",
-          "dateOfBirth": "2010-10-28",
-          "nationality": "England"
-        },
-        {
           "id": 641,
           "name": "Jean-Philippe Mateta",
           "position": "Offence",
@@ -13384,7 +13356,7 @@
       ]
     },
     "397": {
-      "coach": "Fabian Hürzeler",
+      "coach": null,
       "squad": [
         {
           "id": 4040,
@@ -13450,13 +13422,6 @@
           "nationality": "Netherlands"
         },
         {
-          "id": 142075,
-          "name": "Maxim De Cuyper",
-          "position": "Defence",
-          "dateOfBirth": "2000-12-22",
-          "nationality": "Belgium"
-        },
-        {
           "id": 147891,
           "name": "Jaouen Hadjam",
           "position": "Defence",
@@ -13490,6 +13455,13 @@
           "position": "Midfield",
           "dateOfBirth": "1991-06-15",
           "nationality": "Germany"
+        },
+        {
+          "id": 142075,
+          "name": "Maxim De Cuyper",
+          "position": "Midfield",
+          "dateOfBirth": "2000-12-22",
+          "nationality": "Belgium"
         },
         {
           "id": 145613,
@@ -13599,7 +13571,7 @@
       ]
     },
     "402": {
-      "coach": "Keith Andrews",
+      "coach": null,
       "squad": [
         {
           "id": 4419,
@@ -13807,7 +13779,7 @@
       ]
     },
     "1044": {
-      "coach": "Marco Rose",
+      "coach": null,
       "squad": [
         {
           "id": 8079,
@@ -14008,7 +13980,7 @@
       ]
     },
     "1076": {
-      "coach": "Frank Lampard",
+      "coach": null,
       "squad": [
         {
           "id": 4418,
