@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T22:14:30.523Z",
+  "fetchedAt": "2026-12-24T02:42:10.730Z",
   "odds": {
     "560702": {
       "eventTicker": "KXEPLGAME-26DEC26AVLLEE",
@@ -63,12 +63,12 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec26evesun",
       "home": {
         "label": "Everton",
-        "probability": 51,
+        "probability": 52,
         "ticker": "KXEPLGAME-26DEC26EVESUN-EVE"
       },
       "away": {
         "label": "Sunderland",
-        "probability": 21,
+        "probability": 22,
         "ticker": "KXEPLGAME-26DEC26EVESUN-SUN"
       },
       "draw": {
@@ -82,7 +82,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec27covcfc",
       "home": {
         "label": "Coventry City",
-        "probability": 19,
+        "probability": 20,
         "ticker": "KXEPLGAME-26DEC27COVCFC-COV"
       },
       "away": {
@@ -101,7 +101,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec26newmci",
       "home": {
         "label": "Newcastle",
-        "probability": 24,
+        "probability": 25,
         "ticker": "KXEPLGAME-26DEC26NEWMCI-NEW"
       },
       "away": {
@@ -168,7 +168,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 21,
+        "probability": 22,
         "ticker": "KXEPLGAME-26DEC26HULLFC-TIE"
       }
     },
@@ -177,7 +177,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec26ipsbre",
       "home": {
         "label": "Ipswich Town",
-        "probability": 19,
+        "probability": 20,
         "ticker": "KXEPLGAME-26DEC26IPSBRE-IPS"
       },
       "away": {
@@ -187,7 +187,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 23,
+        "probability": 22,
         "ticker": "KXEPLGAME-26DEC26IPSBRE-TIE"
       }
     },
@@ -215,7 +215,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec30covbre",
       "home": {
         "label": "Coventry City",
-        "probability": 25,
+        "probability": 24,
         "ticker": "KXEPLGAME-26DEC30COVBRE-COV"
       },
       "away": {
@@ -329,7 +329,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec29totbri",
       "home": {
         "label": "Tottenham",
-        "probability": 38,
+        "probability": 39,
         "ticker": "KXEPLGAME-26DEC29TOTBRI-TOT"
       },
       "away": {
@@ -353,7 +353,7 @@
       },
       "away": {
         "label": "Man City",
-        "probability": 59,
+        "probability": 58,
         "ticker": "KXEPLGAME-26DEC29EVEMCI-MCI"
       },
       "draw": {
@@ -367,7 +367,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec30crybou",
       "home": {
         "label": "Crystal Palace",
-        "probability": 26,
+        "probability": 27,
         "ticker": "KXEPLGAME-26DEC30CRYBOU-CRY"
       },
       "away": {
@@ -609,6 +609,25 @@
         "ticker": "KXEPLGAME-27JAN06LEEMCI-TIE"
       }
     },
+    "560734": {
+      "eventTicker": "KXEPLGAME-27JAN07MUNNEW",
+      "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-27jan07munnew",
+      "home": {
+        "label": "Man United",
+        "probability": 51,
+        "ticker": "KXEPLGAME-27JAN07MUNNEW-MUN"
+      },
+      "away": {
+        "label": "Newcastle",
+        "probability": 27,
+        "ticker": "KXEPLGAME-27JAN07MUNNEW-NEW"
+      },
+      "draw": {
+        "label": "Draw",
+        "probability": 24,
+        "ticker": "KXEPLGAME-27JAN07MUNNEW-TIE"
+      }
+    },
     "560735": {
       "eventTicker": "KXEPLGAME-27JAN05BRIBOU",
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-27jan05bribou",
@@ -728,7 +747,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-27jan06ipscov",
       "home": {
         "label": "Ipswich Town",
-        "probability": 42,
+        "probability": 43,
         "ticker": "KXEPLGAME-27JAN06IPSCOV-IPS"
       },
       "away": {
