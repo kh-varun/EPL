@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T21:36:37.891Z",
+  "fetchedAt": "2026-12-25T01:51:03.782Z",
   "odds": {
     "560702": {
       "eventTicker": "KXEPLGAME-26DEC26AVLLEE",
@@ -16,7 +16,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 29,
+        "probability": 28,
         "ticker": "KXEPLGAME-26DEC26AVLLEE-TIE"
       }
     },
@@ -73,7 +73,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 28,
+        "probability": 29,
         "ticker": "KXEPLGAME-26DEC26EVESUN-TIE"
       }
     },
@@ -101,7 +101,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec26newmci",
       "home": {
         "label": "Newcastle",
-        "probability": 25,
+        "probability": 24,
         "ticker": "KXEPLGAME-26DEC26NEWMCI-NEW"
       },
       "away": {
@@ -139,7 +139,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-26dec26totbou",
       "home": {
         "label": "Tottenham",
-        "probability": 42,
+        "probability": 43,
         "ticker": "KXEPLGAME-26DEC26TOTBOU-TOT"
       },
       "away": {
@@ -163,12 +163,12 @@
       },
       "away": {
         "label": "Liverpool",
-        "probability": 64,
+        "probability": 63,
         "ticker": "KXEPLGAME-26DEC26HULLFC-LFC"
       },
       "draw": {
         "label": "Draw",
-        "probability": 22,
+        "probability": 21,
         "ticker": "KXEPLGAME-26DEC26HULLFC-TIE"
       }
     },
@@ -282,7 +282,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 27,
+        "probability": 26,
         "ticker": "KXEPLGAME-26DEC29HULLEE-TIE"
       }
     },
@@ -614,12 +614,12 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-27jan07munnew",
       "home": {
         "label": "Man United",
-        "probability": 50,
+        "probability": 49,
         "ticker": "KXEPLGAME-27JAN07MUNNEW-MUN"
       },
       "away": {
         "label": "Newcastle",
-        "probability": 27,
+        "probability": 31,
         "ticker": "KXEPLGAME-27JAN07MUNNEW-NEW"
       },
       "draw": {
@@ -657,7 +657,7 @@
       },
       "away": {
         "label": "Hull City",
-        "probability": 14,
+        "probability": 15,
         "ticker": "KXEPLGAME-27JAN05NFOHUL-HUL"
       },
       "draw": {
