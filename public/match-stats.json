@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T19:44:59.324Z",
+  "fetchedAt": "2026-12-26T23:01:12.205Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -7393,6 +7393,63 @@
           "teamId": 71,
           "player": "Noah Sadiki",
           "minute": 70,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560707": {
+      "utcDate": "2026-12-26T20:00:00Z",
+      "homeTeamId": 67,
+      "awayTeamId": 65,
+      "stats": {
+        "65": {
+          "shots": 12,
+          "shotsOnTarget": 6,
+          "possession": 49.7,
+          "passes": 444,
+          "passAccuracy": 0.8,
+          "fouls": 15,
+          "corners": 4,
+          "offsides": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "67": {
+          "shots": 12,
+          "shotsOnTarget": 5,
+          "possession": 50.3,
+          "passes": 435,
+          "passAccuracy": 0.8,
+          "fouls": 14,
+          "corners": 6,
+          "offsides": 5,
+          "yellowCards": 0,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 65,
+          "player": "Erling Haaland",
+          "minute": 17,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 67,
+          "player": "Jacob Murphy",
+          "minute": 41,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 65,
+          "player": "Jérémy Doku",
+          "minute": 44,
           "extraMinute": null,
           "ownGoal": false,
           "penalty": false

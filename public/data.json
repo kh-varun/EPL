@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T19:44:58.325Z",
+  "fetchedAt": "2026-12-26T23:01:11.741Z",
   "standings": [
     {
       "position": 1,
@@ -23,6 +23,25 @@
     {
       "position": 2,
       "team": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "shortName": "Man City",
+        "tla": "MCI",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "playedGames": 17,
+      "won": 10,
+      "draw": 4,
+      "lost": 3,
+      "points": 34,
+      "goalsFor": 34,
+      "goalsAgainst": 22,
+      "goalDifference": 12,
+      "form": null
+    },
+    {
+      "position": 3,
+      "team": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
         "shortName": "Brighton Hove",
@@ -37,25 +56,6 @@
       "goalsFor": 36,
       "goalsAgainst": 11,
       "goalDifference": 25,
-      "form": null
-    },
-    {
-      "position": 3,
-      "team": {
-        "id": 65,
-        "name": "Manchester City FC",
-        "shortName": "Man City",
-        "tla": "MCI",
-        "crest": "https://crests.football-data.org/65.png"
-      },
-      "playedGames": 16,
-      "won": 9,
-      "draw": 4,
-      "lost": 3,
-      "points": 31,
-      "goalsFor": 32,
-      "goalsAgainst": 21,
-      "goalDifference": 11,
       "form": null
     },
     {
@@ -162,14 +162,14 @@
         "tla": "NEW",
         "crest": "https://crests.football-data.org/67.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 7,
       "draw": 4,
-      "lost": 5,
+      "lost": 6,
       "points": 25,
-      "goalsFor": 25,
-      "goalsAgainst": 21,
-      "goalDifference": 4,
+      "goalsFor": 26,
+      "goalsAgainst": 23,
+      "goalDifference": 3,
       "form": null
     },
     {
@@ -383,6 +383,31 @@
     }
   ],
   "lastResults": [
+    {
+      "id": 560707,
+      "utcDate": "2026-12-26T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "homeTeam": {
+        "id": 67,
+        "name": "Newcastle United FC",
+        "shortName": "Newcastle",
+        "tla": "NEW",
+        "crest": "https://crests.football-data.org/67.png"
+      },
+      "awayTeam": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "shortName": "Man City",
+        "tla": "MCI",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "winner": "AWAY_TEAM"
+      }
+    },
     {
       "id": 560710,
       "utcDate": "2026-12-26T17:30:00Z",
@@ -4535,32 +4560,6 @@
     }
   ],
   "nextFixtures": [
-    {
-      "id": 560707,
-      "utcDate": "2026-12-26T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 17,
-      "homeTeam": {
-        "id": 67,
-        "name": "Newcastle United FC",
-        "shortName": "Newcastle",
-        "tla": "NEW",
-        "crest": "https://crests.football-data.org/67.png"
-      },
-      "awayTeam": {
-        "id": 65,
-        "name": "Manchester City FC",
-        "shortName": "Man City",
-        "tla": "MCI",
-        "crest": "https://crests.football-data.org/65.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": "NBC"
-    },
     {
       "id": 560706,
       "utcDate": "2026-12-27T14:00:00Z",
