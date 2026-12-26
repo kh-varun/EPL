@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T19:32:43.579Z",
+  "fetchedAt": "2026-12-26T15:48:36.827Z",
   "standings": [
     {
       "position": 1,
@@ -23,6 +23,25 @@
     {
       "position": 2,
       "team": {
+        "id": 397,
+        "name": "Brighton & Hove Albion FC",
+        "shortName": "Brighton Hove",
+        "tla": "BHA",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "playedGames": 17,
+      "won": 10,
+      "draw": 3,
+      "lost": 4,
+      "points": 33,
+      "goalsFor": 33,
+      "goalsAgainst": 11,
+      "goalDifference": 22,
+      "form": null
+    },
+    {
+      "position": 3,
+      "team": {
         "id": 65,
         "name": "Manchester City FC",
         "shortName": "Man City",
@@ -37,25 +56,6 @@
       "goalsFor": 32,
       "goalsAgainst": 21,
       "goalDifference": 11,
-      "form": null
-    },
-    {
-      "position": 3,
-      "team": {
-        "id": 397,
-        "name": "Brighton & Hove Albion FC",
-        "shortName": "Brighton Hove",
-        "tla": "BHA",
-        "crest": "https://crests.football-data.org/397.png"
-      },
-      "playedGames": 16,
-      "won": 9,
-      "draw": 3,
-      "lost": 4,
-      "points": 30,
-      "goalsFor": 32,
-      "goalsAgainst": 11,
-      "goalDifference": 21,
       "form": null
     },
     {
@@ -80,24 +80,43 @@
     {
       "position": 5,
       "team": {
+        "id": 58,
+        "name": "Aston Villa FC",
+        "shortName": "Aston Villa",
+        "tla": "AVL",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "playedGames": 17,
+      "won": 7,
+      "draw": 7,
+      "lost": 3,
+      "points": 28,
+      "goalsFor": 31,
+      "goalsAgainst": 23,
+      "goalDifference": 8,
+      "form": null
+    },
+    {
+      "position": 6,
+      "team": {
         "id": 341,
         "name": "Leeds United FC",
         "shortName": "Leeds United",
         "tla": "LEE",
         "crest": "https://crests.football-data.org/341.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 7,
       "draw": 6,
-      "lost": 3,
+      "lost": 4,
       "points": 27,
       "goalsFor": 22,
-      "goalsAgainst": 12,
-      "goalDifference": 10,
+      "goalsAgainst": 14,
+      "goalDifference": 8,
       "form": null
     },
     {
-      "position": 6,
+      "position": 7,
       "team": {
         "id": 402,
         "name": "Brentford FC",
@@ -105,33 +124,14 @@
         "tla": "BRE",
         "crest": "https://crests.football-data.org/402.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 6,
-      "draw": 7,
+      "draw": 8,
       "lost": 3,
-      "points": 25,
+      "points": 26,
       "goalsFor": 29,
       "goalsAgainst": 17,
       "goalDifference": 12,
-      "form": null
-    },
-    {
-      "position": 7,
-      "team": {
-        "id": 58,
-        "name": "Aston Villa FC",
-        "shortName": "Aston Villa",
-        "tla": "AVL",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "playedGames": 16,
-      "won": 6,
-      "draw": 7,
-      "lost": 3,
-      "points": 25,
-      "goalsFor": 29,
-      "goalsAgainst": 23,
-      "goalDifference": 6,
       "form": null
     },
     {
@@ -194,43 +194,62 @@
     {
       "position": 11,
       "team": {
-        "id": 1044,
-        "name": "AFC Bournemouth",
-        "shortName": "Bournemouth",
-        "tla": "BOU",
-        "crest": "https://crests.football-data.org/bournemouth.png"
-      },
-      "playedGames": 16,
-      "won": 6,
-      "draw": 5,
-      "lost": 5,
-      "points": 23,
-      "goalsFor": 22,
-      "goalsAgainst": 22,
-      "goalDifference": 0,
-      "form": null
-    },
-    {
-      "position": 12,
-      "team": {
         "id": 73,
         "name": "Tottenham Hotspur FC",
         "shortName": "Tottenham",
         "tla": "TOT",
         "crest": "https://crests.football-data.org/73.png"
       },
-      "playedGames": 16,
-      "won": 5,
+      "playedGames": 17,
+      "won": 6,
       "draw": 5,
       "lost": 6,
-      "points": 20,
-      "goalsFor": 17,
+      "points": 23,
+      "goalsFor": 18,
       "goalsAgainst": 17,
-      "goalDifference": 0,
+      "goalDifference": 1,
+      "form": null
+    },
+    {
+      "position": 12,
+      "team": {
+        "id": 1044,
+        "name": "AFC Bournemouth",
+        "shortName": "Bournemouth",
+        "tla": "BOU",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "playedGames": 17,
+      "won": 6,
+      "draw": 5,
+      "lost": 6,
+      "points": 23,
+      "goalsFor": 22,
+      "goalsAgainst": 23,
+      "goalDifference": -1,
       "form": null
     },
     {
       "position": 13,
+      "team": {
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "playedGames": 17,
+      "won": 4,
+      "draw": 7,
+      "lost": 6,
+      "points": 19,
+      "goalsFor": 18,
+      "goalsAgainst": 23,
+      "goalDifference": -5,
+      "form": null
+    },
+    {
+      "position": 14,
       "team": {
         "id": 351,
         "name": "Nottingham Forest FC",
@@ -246,25 +265,6 @@
       "goalsFor": 17,
       "goalsAgainst": 21,
       "goalDifference": -4,
-      "form": null
-    },
-    {
-      "position": 14,
-      "team": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "Everton",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "playedGames": 16,
-      "won": 4,
-      "draw": 6,
-      "lost": 6,
-      "points": 18,
-      "goalsFor": 18,
-      "goalsAgainst": 23,
-      "goalDifference": -5,
       "form": null
     },
     {
@@ -295,11 +295,11 @@
         "tla": "SUN",
         "crest": "https://crests.football-data.org/71.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 3,
-      "draw": 5,
+      "draw": 6,
       "lost": 8,
-      "points": 14,
+      "points": 15,
       "goalsFor": 14,
       "goalsAgainst": 25,
       "goalDifference": -11,
@@ -314,18 +314,37 @@
         "tla": "FUL",
         "crest": "https://crests.football-data.org/63.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 2,
       "draw": 7,
-      "lost": 7,
+      "lost": 8,
       "points": 13,
       "goalsFor": 15,
-      "goalsAgainst": 23,
-      "goalDifference": -8,
+      "goalsAgainst": 24,
+      "goalDifference": -9,
       "form": null
     },
     {
       "position": 18,
+      "team": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "shortName": "Ipswich Town",
+        "tla": "IPS",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "playedGames": 17,
+      "won": 3,
+      "draw": 4,
+      "lost": 10,
+      "points": 13,
+      "goalsFor": 18,
+      "goalsAgainst": 35,
+      "goalDifference": -17,
+      "form": null
+    },
+    {
+      "position": 19,
       "team": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -341,25 +360,6 @@
       "goalsFor": 22,
       "goalsAgainst": 38,
       "goalDifference": -16,
-      "form": null
-    },
-    {
-      "position": 19,
-      "team": {
-        "id": 349,
-        "name": "Ipswich Town FC",
-        "shortName": "Ipswich Town",
-        "tla": "IPS",
-        "crest": "https://crests.football-data.org/349.png"
-      },
-      "playedGames": 16,
-      "won": 3,
-      "draw": 3,
-      "lost": 10,
-      "points": 12,
-      "goalsFor": 18,
-      "goalsAgainst": 35,
-      "goalDifference": -17,
       "form": null
     },
     {
@@ -383,6 +383,31 @@
     }
   ],
   "lastResults": [
+    {
+      "id": 560702,
+      "utcDate": "2026-12-26T12:30:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "homeTeam": {
+        "id": 58,
+        "name": "Aston Villa FC",
+        "shortName": "Aston Villa",
+        "tla": "AVL",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "awayTeam": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "shortName": "Leeds United",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "winner": "HOME_TEAM"
+      }
+    },
     {
       "id": 560701,
       "utcDate": "2026-12-21T20:00:00Z",

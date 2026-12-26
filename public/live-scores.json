@@ -1,4 +1,45 @@
 {
-  "fetchedAt": "2026-12-22T02:46:51.785Z",
-  "matches": {}
+  "fetchedAt": "2026-12-26T15:48:37.493Z",
+  "matches": {
+    "560705": {
+      "status": "IN_PLAY",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "homeTeamId": 62,
+      "awayTeamId": 71,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    "560708": {
+      "status": "IN_PLAY",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "homeTeamId": 63,
+      "awayTeamId": 397,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    "560709": {
+      "status": "IN_PLAY",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "homeTeamId": 73,
+      "awayTeamId": 1044,
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    "560711": {
+      "status": "IN_PLAY",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "homeTeamId": 349,
+      "awayTeamId": 402,
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    }
+  }
 }
