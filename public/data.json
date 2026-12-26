@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T15:48:36.827Z",
+  "fetchedAt": "2026-12-26T19:44:58.325Z",
   "standings": [
     {
       "position": 1,
@@ -34,9 +34,9 @@
       "draw": 3,
       "lost": 4,
       "points": 33,
-      "goalsFor": 33,
+      "goalsFor": 36,
       "goalsAgainst": 11,
-      "goalDifference": 22,
+      "goalDifference": 25,
       "form": null
     },
     {
@@ -67,13 +67,13 @@
         "tla": "LIV",
         "crest": "https://crests.football-data.org/64.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 8,
-      "draw": 5,
+      "draw": 6,
       "lost": 3,
-      "points": 29,
-      "goalsFor": 23,
-      "goalsAgainst": 16,
+      "points": 30,
+      "goalsFor": 24,
+      "goalsAgainst": 17,
       "goalDifference": 7,
       "form": null
     },
@@ -137,6 +137,25 @@
     {
       "position": 8,
       "team": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "shortName": "Hull City",
+        "tla": "HUL",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "playedGames": 17,
+      "won": 6,
+      "draw": 7,
+      "lost": 4,
+      "points": 25,
+      "goalsFor": 23,
+      "goalsAgainst": 17,
+      "goalDifference": 6,
+      "form": null
+    },
+    {
+      "position": 9,
+      "team": {
         "id": 67,
         "name": "Newcastle United FC",
         "shortName": "Newcastle",
@@ -151,25 +170,6 @@
       "goalsFor": 25,
       "goalsAgainst": 21,
       "goalDifference": 4,
-      "form": null
-    },
-    {
-      "position": 9,
-      "team": {
-        "id": 322,
-        "name": "Hull City AFC",
-        "shortName": "Hull City",
-        "tla": "HUL",
-        "crest": "https://crests.football-data.org/322.png"
-      },
-      "playedGames": 16,
-      "won": 6,
-      "draw": 6,
-      "lost": 4,
-      "points": 24,
-      "goalsFor": 22,
-      "goalsAgainst": 16,
-      "goalDifference": 6,
       "form": null
     },
     {
@@ -232,25 +232,6 @@
     {
       "position": 13,
       "team": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "Everton",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "playedGames": 17,
-      "won": 4,
-      "draw": 7,
-      "lost": 6,
-      "points": 19,
-      "goalsFor": 18,
-      "goalsAgainst": 23,
-      "goalDifference": -5,
-      "form": null
-    },
-    {
-      "position": 14,
-      "team": {
         "id": 351,
         "name": "Nottingham Forest FC",
         "shortName": "Nottingham",
@@ -268,7 +249,45 @@
       "form": null
     },
     {
+      "position": 14,
+      "team": {
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "playedGames": 17,
+      "won": 4,
+      "draw": 6,
+      "lost": 7,
+      "points": 18,
+      "goalsFor": 18,
+      "goalsAgainst": 25,
+      "goalDifference": -7,
+      "form": null
+    },
+    {
       "position": 15,
+      "team": {
+        "id": 71,
+        "name": "Sunderland AFC",
+        "shortName": "Sunderland",
+        "tla": "SUN",
+        "crest": "https://crests.football-data.org/71.png"
+      },
+      "playedGames": 17,
+      "won": 4,
+      "draw": 5,
+      "lost": 8,
+      "points": 17,
+      "goalsFor": 16,
+      "goalsAgainst": 25,
+      "goalDifference": -9,
+      "form": null
+    },
+    {
+      "position": 16,
       "team": {
         "id": 1076,
         "name": "Coventry City FC",
@@ -287,25 +306,6 @@
       "form": null
     },
     {
-      "position": 16,
-      "team": {
-        "id": 71,
-        "name": "Sunderland AFC",
-        "shortName": "Sunderland",
-        "tla": "SUN",
-        "crest": "https://crests.football-data.org/71.png"
-      },
-      "playedGames": 17,
-      "won": 3,
-      "draw": 6,
-      "lost": 8,
-      "points": 15,
-      "goalsFor": 14,
-      "goalsAgainst": 25,
-      "goalDifference": -11,
-      "form": null
-    },
-    {
       "position": 17,
       "team": {
         "id": 63,
@@ -320,8 +320,8 @@
       "lost": 8,
       "points": 13,
       "goalsFor": 15,
-      "goalsAgainst": 24,
-      "goalDifference": -9,
+      "goalsAgainst": 27,
+      "goalDifference": -12,
       "form": null
     },
     {
@@ -383,6 +383,131 @@
     }
   ],
   "lastResults": [
+    {
+      "id": 560710,
+      "utcDate": "2026-12-26T17:30:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "homeTeam": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "shortName": "Hull City",
+        "tla": "HUL",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "awayTeam": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "winner": "DRAW"
+      }
+    },
+    {
+      "id": 560705,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "homeTeam": {
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "awayTeam": {
+        "id": 71,
+        "name": "Sunderland AFC",
+        "shortName": "Sunderland",
+        "tla": "SUN",
+        "crest": "https://crests.football-data.org/71.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "winner": "AWAY_TEAM"
+      }
+    },
+    {
+      "id": 560708,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "homeTeam": {
+        "id": 63,
+        "name": "Fulham FC",
+        "shortName": "Fulham",
+        "tla": "FUL",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "awayTeam": {
+        "id": 397,
+        "name": "Brighton & Hove Albion FC",
+        "shortName": "Brighton Hove",
+        "tla": "BHA",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 4,
+        "winner": "AWAY_TEAM"
+      }
+    },
+    {
+      "id": 560709,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "homeTeam": {
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "shortName": "Tottenham",
+        "tla": "TOT",
+        "crest": "https://crests.football-data.org/73.png"
+      },
+      "awayTeam": {
+        "id": 1044,
+        "name": "AFC Bournemouth",
+        "shortName": "Bournemouth",
+        "tla": "BOU",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "winner": "HOME_TEAM"
+      }
+    },
+    {
+      "id": 560711,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "homeTeam": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "shortName": "Ipswich Town",
+        "tla": "IPS",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "awayTeam": {
+        "id": 402,
+        "name": "Brentford FC",
+        "shortName": "Brentford",
+        "tla": "BRE",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "winner": "DRAW"
+      }
+    },
     {
       "id": 560702,
       "utcDate": "2026-12-26T12:30:00Z",
@@ -4410,162 +4535,6 @@
     }
   ],
   "nextFixtures": [
-    {
-      "id": 560702,
-      "utcDate": "2026-12-26T12:30:00Z",
-      "status": "TIMED",
-      "matchday": 17,
-      "homeTeam": {
-        "id": 58,
-        "name": "Aston Villa FC",
-        "shortName": "Aston Villa",
-        "tla": "AVL",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "awayTeam": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "shortName": "Leeds United",
-        "tla": "LEE",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": "Universo"
-    },
-    {
-      "id": 560705,
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 17,
-      "homeTeam": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "Everton",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "awayTeam": {
-        "id": 71,
-        "name": "Sunderland AFC",
-        "shortName": "Sunderland",
-        "tla": "SUN",
-        "crest": "https://crests.football-data.org/71.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": "USA Network"
-    },
-    {
-      "id": 560708,
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 17,
-      "homeTeam": {
-        "id": 63,
-        "name": "Fulham FC",
-        "shortName": "Fulham",
-        "tla": "FUL",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "awayTeam": {
-        "id": 397,
-        "name": "Brighton & Hove Albion FC",
-        "shortName": "Brighton Hove",
-        "tla": "BHA",
-        "crest": "https://crests.football-data.org/397.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": "Peacock"
-    },
-    {
-      "id": 560709,
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 17,
-      "homeTeam": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "shortName": "Tottenham",
-        "tla": "TOT",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "awayTeam": {
-        "id": 1044,
-        "name": "AFC Bournemouth",
-        "shortName": "Bournemouth",
-        "tla": "BOU",
-        "crest": "https://crests.football-data.org/bournemouth.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": "Peacock"
-    },
-    {
-      "id": 560711,
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 17,
-      "homeTeam": {
-        "id": 349,
-        "name": "Ipswich Town FC",
-        "shortName": "Ipswich Town",
-        "tla": "IPS",
-        "crest": "https://crests.football-data.org/349.png"
-      },
-      "awayTeam": {
-        "id": 402,
-        "name": "Brentford FC",
-        "shortName": "Brentford",
-        "tla": "BRE",
-        "crest": "https://crests.football-data.org/402.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": "Peacock"
-    },
-    {
-      "id": 560710,
-      "utcDate": "2026-12-26T17:30:00Z",
-      "status": "TIMED",
-      "matchday": 17,
-      "homeTeam": {
-        "id": 322,
-        "name": "Hull City AFC",
-        "shortName": "Hull City",
-        "tla": "HUL",
-        "crest": "https://crests.football-data.org/322.png"
-      },
-      "awayTeam": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "shortName": "Liverpool",
-        "tla": "LIV",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": "NBC"
-    },
     {
       "id": 560707,
       "utcDate": "2026-12-26T20:00:00Z",

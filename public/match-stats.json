@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T15:48:37.490Z",
+  "fetchedAt": "2026-12-26T19:44:59.324Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -7349,6 +7349,193 @@
           "penalty": false
         }
       ]
+    },
+    "560705": {
+      "utcDate": "2026-12-26T15:00:00Z",
+      "homeTeamId": 62,
+      "awayTeamId": 71,
+      "stats": {
+        "62": {
+          "shots": 18,
+          "shotsOnTarget": 2,
+          "possession": 62.7,
+          "passes": 515,
+          "passAccuracy": 0.9,
+          "fouls": 10,
+          "corners": 11,
+          "offsides": 4,
+          "yellowCards": 3,
+          "redCards": 0
+        },
+        "71": {
+          "shots": 11,
+          "shotsOnTarget": 5,
+          "possession": 37.3,
+          "passes": 313,
+          "passAccuracy": 0.8,
+          "fouls": 8,
+          "corners": 4,
+          "offsides": 2,
+          "yellowCards": 2,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 71,
+          "player": "Nilson Angulo",
+          "minute": 41,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 71,
+          "player": "Noah Sadiki",
+          "minute": 70,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560708": {
+      "utcDate": "2026-12-26T15:00:00Z",
+      "homeTeamId": 63,
+      "awayTeamId": 397,
+      "stats": {
+        "63": {
+          "shots": 4,
+          "shotsOnTarget": 3,
+          "possession": 49.9,
+          "passes": 473,
+          "passAccuracy": 0.8,
+          "fouls": 7,
+          "corners": 4,
+          "offsides": 3,
+          "yellowCards": 3,
+          "redCards": 0
+        },
+        "397": {
+          "shots": 21,
+          "shotsOnTarget": 8,
+          "possession": 50.1,
+          "passes": 474,
+          "passAccuracy": 0.8,
+          "fouls": 18,
+          "corners": 11,
+          "offsides": 1,
+          "yellowCards": 3,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 397,
+          "player": "Jack Hinshelwood",
+          "minute": 6,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 397,
+          "player": "Jack Hinshelwood",
+          "minute": 50,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 397,
+          "player": "Charalambos Kostoulas",
+          "minute": 57,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 397,
+          "player": "Yasin Ayari",
+          "minute": 90,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560709": {
+      "utcDate": "2026-12-26T15:00:00Z",
+      "homeTeamId": 73,
+      "awayTeamId": 1044,
+      "stats": {
+        "73": {
+          "shots": 14,
+          "shotsOnTarget": 4,
+          "possession": 48.9,
+          "passes": 437,
+          "passAccuracy": 0.9,
+          "fouls": 18,
+          "corners": 5,
+          "offsides": 2,
+          "yellowCards": 2,
+          "redCards": 0
+        },
+        "1044": {
+          "shots": 11,
+          "shotsOnTarget": 3,
+          "possession": 51.1,
+          "passes": 451,
+          "passAccuracy": 0.8,
+          "fouls": 12,
+          "corners": 4,
+          "offsides": 3,
+          "yellowCards": 2,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 73,
+          "player": "James Maddison",
+          "minute": 12,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560711": {
+      "utcDate": "2026-12-26T15:00:00Z",
+      "homeTeamId": 349,
+      "awayTeamId": 402,
+      "stats": {
+        "349": {
+          "shots": 11,
+          "shotsOnTarget": 1,
+          "possession": 40.9,
+          "passes": 305,
+          "passAccuracy": 0.7,
+          "fouls": 10,
+          "corners": 2,
+          "offsides": 2,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "402": {
+          "shots": 13,
+          "shotsOnTarget": 1,
+          "possession": 59.1,
+          "passes": 431,
+          "passAccuracy": 0.8,
+          "fouls": 14,
+          "corners": 3,
+          "offsides": 3,
+          "yellowCards": 0,
+          "redCards": 0
+        }
+      },
+      "scorers": []
     }
   }
 }
