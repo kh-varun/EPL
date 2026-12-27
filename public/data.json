@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T20:10:29.372Z",
+  "fetchedAt": "2026-12-27T23:45:50.541Z",
   "standings": [
     {
       "position": 1,
@@ -15,8 +15,8 @@
       "draw": 5,
       "lost": 1,
       "points": 38,
-      "goalsFor": 28,
-      "goalsAgainst": 14,
+      "goalsFor": 29,
+      "goalsAgainst": 15,
       "goalDifference": 14,
       "form": null
     },
@@ -357,8 +357,8 @@
       "draw": 4,
       "lost": 10,
       "points": 13,
-      "goalsFor": 22,
-      "goalsAgainst": 38,
+      "goalsFor": 23,
+      "goalsAgainst": 39,
       "goalDifference": -16,
       "form": null
     },
@@ -383,6 +383,31 @@
     }
   ],
   "lastResults": [
+    {
+      "id": 560704,
+      "utcDate": "2026-12-27T19:00:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "homeTeam": {
+        "id": 354,
+        "name": "Crystal Palace FC",
+        "shortName": "Crystal Palace",
+        "tla": "CRY",
+        "crest": "https://crests.football-data.org/354.png"
+      },
+      "awayTeam": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "winner": "DRAW"
+      }
+    },
     {
       "id": 560703,
       "utcDate": "2026-12-27T16:30:00Z",
@@ -4611,32 +4636,6 @@
   ],
   "nextFixtures": [
     {
-      "id": 560704,
-      "utcDate": "2026-12-27T19:00:00Z",
-      "status": "IN_PLAY",
-      "matchday": 17,
-      "homeTeam": {
-        "id": 354,
-        "name": "Crystal Palace FC",
-        "shortName": "Crystal Palace",
-        "tla": "CRY",
-        "crest": "https://crests.football-data.org/354.png"
-      },
-      "awayTeam": {
-        "id": 57,
-        "name": "Arsenal FC",
-        "shortName": "Arsenal",
-        "tla": "ARS",
-        "crest": "https://crests.football-data.org/57.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0,
-        "winner": "DRAW"
-      },
-      "broadcast": "NBC"
-    },
-    {
       "id": 560716,
       "utcDate": "2026-12-29T19:30:00Z",
       "status": "TIMED",
@@ -4738,7 +4737,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560713,
@@ -4790,7 +4789,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560717,
@@ -4816,7 +4815,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560721,
@@ -4868,7 +4867,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560718,
@@ -4894,7 +4893,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "Peacock"
     },
     {
       "id": 560724,

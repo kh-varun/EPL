@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T20:10:29.885Z",
+  "fetchedAt": "2026-12-27T23:45:50.889Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -7393,6 +7393,55 @@
           "teamId": 66,
           "player": "Marcus Rashford",
           "minute": 51,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        }
+      ]
+    },
+    "560704": {
+      "utcDate": "2026-12-27T19:00:00Z",
+      "homeTeamId": 354,
+      "awayTeamId": 57,
+      "stats": {
+        "57": {
+          "shots": 9,
+          "shotsOnTarget": 7,
+          "possession": 66.5,
+          "passes": 567,
+          "passAccuracy": 0.9,
+          "fouls": 13,
+          "corners": 9,
+          "offsides": 2,
+          "yellowCards": 3,
+          "redCards": 0
+        },
+        "354": {
+          "shots": 6,
+          "shotsOnTarget": 1,
+          "possession": 33.5,
+          "passes": 296,
+          "passAccuracy": 0.8,
+          "fouls": 14,
+          "corners": 1,
+          "offsides": 3,
+          "yellowCards": 2,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 57,
+          "player": "Kai Havertz",
+          "minute": 71,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 354,
+          "player": "Axel Disasi",
+          "minute": 80,
           "extraMinute": null,
           "ownGoal": false,
           "penalty": false
