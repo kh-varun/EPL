@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T23:01:11.741Z",
+  "fetchedAt": "2026-12-27T20:10:29.372Z",
   "standings": [
     {
       "position": 1,
@@ -10,11 +10,11 @@
         "tla": "ARS",
         "crest": "https://crests.football-data.org/57.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 11,
-      "draw": 4,
+      "draw": 5,
       "lost": 1,
-      "points": 37,
+      "points": 38,
       "goalsFor": 28,
       "goalsAgainst": 14,
       "goalDifference": 14,
@@ -137,6 +137,25 @@
     {
       "position": 8,
       "team": {
+        "id": 61,
+        "name": "Chelsea FC",
+        "shortName": "Chelsea",
+        "tla": "CHE",
+        "crest": "https://crests.football-data.org/61.png"
+      },
+      "playedGames": 17,
+      "won": 8,
+      "draw": 2,
+      "lost": 7,
+      "points": 26,
+      "goalsFor": 33,
+      "goalsAgainst": 30,
+      "goalDifference": 3,
+      "form": null
+    },
+    {
+      "position": 9,
+      "team": {
         "id": 322,
         "name": "Hull City AFC",
         "shortName": "Hull City",
@@ -154,7 +173,7 @@
       "form": null
     },
     {
-      "position": 9,
+      "position": 10,
       "team": {
         "id": 67,
         "name": "Newcastle United FC",
@@ -170,25 +189,6 @@
       "goalsFor": 26,
       "goalsAgainst": 23,
       "goalDifference": 3,
-      "form": null
-    },
-    {
-      "position": 10,
-      "team": {
-        "id": 61,
-        "name": "Chelsea FC",
-        "shortName": "Chelsea",
-        "tla": "CHE",
-        "crest": "https://crests.football-data.org/61.png"
-      },
-      "playedGames": 16,
-      "won": 7,
-      "draw": 2,
-      "lost": 7,
-      "points": 23,
-      "goalsFor": 30,
-      "goalsAgainst": 29,
-      "goalDifference": 1,
       "form": null
     },
     {
@@ -238,14 +238,14 @@
         "tla": "NOT",
         "crest": "https://crests.football-data.org/351.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 4,
       "draw": 6,
-      "lost": 6,
+      "lost": 7,
       "points": 18,
       "goalsFor": 17,
-      "goalsAgainst": 21,
-      "goalDifference": -4,
+      "goalsAgainst": 23,
+      "goalDifference": -6,
       "form": null
     },
     {
@@ -295,18 +295,37 @@
         "tla": "COV",
         "crest": "https://crests.football-data.org/1076.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 5,
       "draw": 1,
-      "lost": 10,
+      "lost": 11,
       "points": 16,
-      "goalsFor": 17,
-      "goalsAgainst": 34,
-      "goalDifference": -17,
+      "goalsFor": 18,
+      "goalsAgainst": 37,
+      "goalDifference": -19,
       "form": null
     },
     {
       "position": 17,
+      "team": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "shortName": "Man United",
+        "tla": "MUN",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "playedGames": 17,
+      "won": 3,
+      "draw": 5,
+      "lost": 9,
+      "points": 14,
+      "goalsFor": 23,
+      "goalsAgainst": 35,
+      "goalDifference": -12,
+      "form": null
+    },
+    {
+      "position": 18,
       "team": {
         "id": 63,
         "name": "Fulham FC",
@@ -325,7 +344,26 @@
       "form": null
     },
     {
-      "position": 18,
+      "position": 19,
+      "team": {
+        "id": 354,
+        "name": "Crystal Palace FC",
+        "shortName": "Crystal Palace",
+        "tla": "CRY",
+        "crest": "https://crests.football-data.org/354.png"
+      },
+      "playedGames": 17,
+      "won": 3,
+      "draw": 4,
+      "lost": 10,
+      "points": 13,
+      "goalsFor": 22,
+      "goalsAgainst": 38,
+      "goalDifference": -16,
+      "form": null
+    },
+    {
+      "position": 20,
       "team": {
         "id": 349,
         "name": "Ipswich Town FC",
@@ -342,47 +380,59 @@
       "goalsAgainst": 35,
       "goalDifference": -17,
       "form": null
-    },
+    }
+  ],
+  "lastResults": [
     {
-      "position": 19,
-      "team": {
-        "id": 354,
-        "name": "Crystal Palace FC",
-        "shortName": "Crystal Palace",
-        "tla": "CRY",
-        "crest": "https://crests.football-data.org/354.png"
-      },
-      "playedGames": 16,
-      "won": 3,
-      "draw": 3,
-      "lost": 10,
-      "points": 12,
-      "goalsFor": 22,
-      "goalsAgainst": 38,
-      "goalDifference": -16,
-      "form": null
-    },
-    {
-      "position": 20,
-      "team": {
+      "id": 560703,
+      "utcDate": "2026-12-27T16:30:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "homeTeam": {
         "id": 66,
         "name": "Manchester United FC",
         "shortName": "Man United",
         "tla": "MUN",
         "crest": "https://crests.football-data.org/66.png"
       },
-      "playedGames": 16,
-      "won": 2,
-      "draw": 5,
-      "lost": 9,
-      "points": 11,
-      "goalsFor": 21,
-      "goalsAgainst": 35,
-      "goalDifference": -14,
-      "form": null
-    }
-  ],
-  "lastResults": [
+      "awayTeam": {
+        "id": 351,
+        "name": "Nottingham Forest FC",
+        "shortName": "Nottingham",
+        "tla": "NOT",
+        "crest": "https://crests.football-data.org/351.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "winner": "HOME_TEAM"
+      }
+    },
+    {
+      "id": 560706,
+      "utcDate": "2026-12-27T14:00:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "homeTeam": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "shortName": "Coventry City",
+        "tla": "COV",
+        "crest": "https://crests.football-data.org/1076.png"
+      },
+      "awayTeam": {
+        "id": 61,
+        "name": "Chelsea FC",
+        "shortName": "Chelsea",
+        "tla": "CHE",
+        "crest": "https://crests.football-data.org/61.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 3,
+        "winner": "AWAY_TEAM"
+      }
+    },
     {
       "id": 560707,
       "utcDate": "2026-12-26T20:00:00Z",
@@ -4561,61 +4611,9 @@
   ],
   "nextFixtures": [
     {
-      "id": 560706,
-      "utcDate": "2026-12-27T14:00:00Z",
-      "status": "TIMED",
-      "matchday": 17,
-      "homeTeam": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "shortName": "Coventry City",
-        "tla": "COV",
-        "crest": "https://crests.football-data.org/1076.png"
-      },
-      "awayTeam": {
-        "id": 61,
-        "name": "Chelsea FC",
-        "shortName": "Chelsea",
-        "tla": "CHE",
-        "crest": "https://crests.football-data.org/61.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": "USA Network"
-    },
-    {
-      "id": 560703,
-      "utcDate": "2026-12-27T16:30:00Z",
-      "status": "TIMED",
-      "matchday": 17,
-      "homeTeam": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "shortName": "Man United",
-        "tla": "MUN",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "awayTeam": {
-        "id": 351,
-        "name": "Nottingham Forest FC",
-        "shortName": "Nottingham",
-        "tla": "NOT",
-        "crest": "https://crests.football-data.org/351.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": "USA Network"
-    },
-    {
       "id": 560704,
       "utcDate": "2026-12-27T19:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 17,
       "homeTeam": {
         "id": 354,
@@ -4632,9 +4630,9 @@
         "crest": "https://crests.football-data.org/57.png"
       },
       "score": {
-        "home": null,
-        "away": null,
-        "winner": null
+        "home": 0,
+        "away": 0,
+        "winner": "DRAW"
       },
       "broadcast": "NBC"
     },
