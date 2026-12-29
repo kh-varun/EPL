@@ -1,4 +1,25 @@
 {
-  "fetchedAt": "2026-12-27T23:45:50.891Z",
-  "matches": {}
+  "fetchedAt": "2026-12-29T19:41:31.038Z",
+  "matches": {
+    "560716": {
+      "status": "IN_PLAY",
+      "utcDate": "2026-12-29T19:30:00Z",
+      "homeTeamId": 322,
+      "awayTeamId": 341,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    "560719": {
+      "status": "IN_PLAY",
+      "utcDate": "2026-12-29T19:30:00Z",
+      "homeTeamId": 73,
+      "awayTeamId": 397,
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    }
+  }
 }
