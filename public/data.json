@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T01:51:17.998Z",
+  "fetchedAt": "2027-01-01T23:31:36.633Z",
   "standings": [
     {
       "position": 1,
@@ -61,6 +61,25 @@
     {
       "position": 4,
       "team": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "shortName": "Leeds United",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "playedGames": 19,
+      "won": 9,
+      "draw": 6,
+      "lost": 4,
+      "points": 33,
+      "goalsFor": 30,
+      "goalsAgainst": 15,
+      "goalDifference": 15,
+      "form": null
+    },
+    {
+      "position": 5,
+      "team": {
         "id": 64,
         "name": "Liverpool FC",
         "shortName": "Liverpool",
@@ -75,25 +94,6 @@
       "goalsFor": 29,
       "goalsAgainst": 19,
       "goalDifference": 10,
-      "form": null
-    },
-    {
-      "position": 5,
-      "team": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "shortName": "Leeds United",
-        "tla": "LEE",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "playedGames": 18,
-      "won": 8,
-      "draw": 6,
-      "lost": 4,
-      "points": 30,
-      "goalsFor": 27,
-      "goalsAgainst": 14,
-      "goalDifference": 13,
       "form": null
     },
     {
@@ -257,14 +257,14 @@
         "tla": "EVE",
         "crest": "https://crests.football-data.org/62.png"
       },
-      "playedGames": 18,
+      "playedGames": 19,
       "won": 4,
       "draw": 7,
-      "lost": 7,
+      "lost": 8,
       "points": 19,
-      "goalsFor": 18,
-      "goalsAgainst": 25,
-      "goalDifference": -7,
+      "goalsFor": 19,
+      "goalsAgainst": 28,
+      "goalDifference": -9,
       "form": null
     },
     {
@@ -5117,7 +5117,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560731,
@@ -5143,7 +5143,7 @@
         "away": null,
         "winner": null
       },
-      "broadcast": null
+      "broadcast": "USA Network"
     },
     {
       "id": 560732,
