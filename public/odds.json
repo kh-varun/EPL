@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T23:08:24.143Z",
+  "fetchedAt": "2027-01-01T03:48:14.190Z",
   "odds": {
     "560722": {
       "eventTicker": "KXEPLGAME-27JAN02BOUAVL",
@@ -63,7 +63,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-27jan02arsips",
       "home": {
         "label": "Arsenal",
-        "probability": 85,
+        "probability": 84,
         "ticker": "KXEPLGAME-27JAN02ARSIPS-ARS"
       },
       "away": {
@@ -73,7 +73,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 11,
+        "probability": 10,
         "ticker": "KXEPLGAME-27JAN02ARSIPS-TIE"
       }
     },
@@ -82,7 +82,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-27jan02sunhul",
       "home": {
         "label": "Sunderland",
-        "probability": 49,
+        "probability": 47,
         "ticker": "KXEPLGAME-27JAN02SUNHUL-SUN"
       },
       "away": {
@@ -168,7 +168,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 24,
+        "probability": 23,
         "ticker": "KXEPLGAME-27JAN02BRIMUN-TIE"
       }
     },
@@ -182,7 +182,7 @@
       },
       "away": {
         "label": "Tottenham",
-        "probability": 19,
+        "probability": 20,
         "ticker": "KXEPLGAME-27JAN03MCITOT-TOT"
       },
       "draw": {
@@ -196,7 +196,7 @@
       "kalshiUrl": "https://kalshi.com/markets/kxeplgame/english-premier-league-game/kxeplgame-27jan05arsbre",
       "home": {
         "label": "Arsenal",
-        "probability": 62,
+        "probability": 63,
         "ticker": "KXEPLGAME-27JAN05ARSBRE-ARS"
       },
       "away": {
@@ -206,7 +206,7 @@
       },
       "draw": {
         "label": "Draw",
-        "probability": 21,
+        "probability": 22,
         "ticker": "KXEPLGAME-27JAN05ARSBRE-TIE"
       }
     },
@@ -258,7 +258,7 @@
       },
       "away": {
         "label": "Bournemouth",
-        "probability": 20,
+        "probability": 21,
         "ticker": "KXEPLGAME-27JAN05BRIBOU-BOU"
       },
       "draw": {
