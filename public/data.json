@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T23:31:36.633Z",
+  "fetchedAt": "2027-01-02T03:37:29.395Z",
   "standings": [
     {
       "position": 1,
@@ -383,6 +383,31 @@
     }
   ],
   "lastResults": [
+    {
+      "id": 560724,
+      "utcDate": "2027-01-01T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 19,
+      "homeTeam": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "shortName": "Leeds United",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "awayTeam": {
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "score": {
+        "home": 3,
+        "away": 1,
+        "winner": "HOME_TEAM"
+      }
+    },
     {
       "id": 560714,
       "utcDate": "2026-12-30T20:15:00Z",
@@ -4885,32 +4910,6 @@
     }
   ],
   "nextFixtures": [
-    {
-      "id": 560724,
-      "utcDate": "2027-01-01T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 19,
-      "homeTeam": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "shortName": "Leeds United",
-        "tla": "LEE",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "awayTeam": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "Everton",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "winner": null
-      },
-      "broadcast": "USA Network"
-    },
     {
       "id": 560730,
       "utcDate": "2027-01-02T12:30:00Z",

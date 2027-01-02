@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T01:51:20.149Z",
+  "fetchedAt": "2027-01-02T03:37:30.068Z",
   "stats": {
     "560542": {
       "utcDate": "2026-08-21T19:00:00Z",
@@ -8347,6 +8347,71 @@
           "extraMinute": null,
           "ownGoal": false,
           "penalty": true
+        }
+      ]
+    },
+    "560724": {
+      "utcDate": "2027-01-01T20:00:00Z",
+      "homeTeamId": 341,
+      "awayTeamId": 62,
+      "stats": {
+        "62": {
+          "shots": 9,
+          "shotsOnTarget": 2,
+          "possession": 45.1,
+          "passes": 391,
+          "passAccuracy": 0.8,
+          "fouls": 7,
+          "corners": 1,
+          "offsides": 4,
+          "yellowCards": 3,
+          "redCards": 0
+        },
+        "341": {
+          "shots": 14,
+          "shotsOnTarget": 6,
+          "possession": 54.9,
+          "passes": 465,
+          "passAccuracy": 0.8,
+          "fouls": 8,
+          "corners": 9,
+          "offsides": 2,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      },
+      "scorers": [
+        {
+          "teamId": 341,
+          "player": "Noah Okafor",
+          "minute": 9,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 341,
+          "player": "Sean Longstaff",
+          "minute": 24,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 341,
+          "player": "Dominic Calvert-Lewin",
+          "minute": 45,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "teamId": 62,
+          "player": "Charly Alcaraz",
+          "minute": 80,
+          "extraMinute": null,
+          "ownGoal": false,
+          "penalty": false
         }
       ]
     }
